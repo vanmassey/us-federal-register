@@ -2,244 +2,40 @@
   "source": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest",
   "documents": [
     {
-      "document_number": "2026-26064",
-      "publication_date": "2026-12-21",
-      "title": "Removal of Needs-Based Refugee Act Assistance From the List of Public Income-Maintenance Payments in the Definition of a Public Assistance Household",
-      "type": "Proposed Rule",
-      "abstract": "We propose to revise our Supplemental Security Income (SSI) regulations to remove needs-based payments under the Refugee Act of 1980 (Refugee Act) from the list of public income-maintenance (PIM) payments under our definition of a Public Assistance (PA) household. We are proposing this change to our regulations due to: significant changes in Refugee Cash Assistance (RCA), which have created operational challenges for us when applying our PA household policy and increased the risk of improper SSI payments; the fact that very few PA households are based on one household member's receipt of RCA; and removal's general consistency with the broad directives and administrative priorities discussed in Executive Orders 14163 and 14218.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-26064/removal-of-needs-based-refugee-act-assistance-from-the-list-of-public-income-maintenance-payments-in",
-      "agencies": [
-        {
-          "name": "Social Security Administration",
-          "slug": "social-security-administration"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25976",
-      "publication_date": "2026-12-21",
-      "title": "1675 MHz and 2020 MHz Auction (1675-1695 MHz and 2020-2025 MHz)",
-      "type": "Proposed Rule",
-      "abstract": "In this document, the Federal Communications Commission (FCC or Commission) proposes rules that could lead to the auction of 25 megahertz of prime, mid-band spectrum in the 1675-1695 MHz and 2020- 2025 MHz bands, thereby harnessing the spectrum for advanced communications services, including flexible-use terrestrial networks, innovative direct-to-device operations, or a hybrid of both. This item expands on the Commission's 2019 Notice of Proposed Rulemaking proposing rules to reallocate the 1675-1680 MHz portion of the band for shared use between incumbent federal operations and new, non-federal flexible wireless operations. By proposing to make the 1675-1695 MHz and 2020-2025 MHz bands available through auction for terrestrial commercial use with a secondary Mobile Satellite Service (MSS) allocation for supplemental coverage from space, the Commission continues to facilitate maximum flexibility to ensure the best use of the spectrum.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25976/1675-mhz-and-2020-mhz-auction-1675-1695-mhz-and-2020-2025-mhz",
-      "agencies": [
-        {
-          "name": "Federal Communications Commission",
-          "slug": "federal-communications-commission"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25973",
-      "publication_date": "2026-12-21",
-      "title": "Unleashing Licensed Spectrum for Direct-to-Device; Single Network Future: Supplemental Coverage From Space",
-      "type": "Proposed Rule",
-      "abstract": "In this document, the Federal Communications Commission (Commission) proposes to modernize rules for direct-to-device (D2D) over licensed spectrum. The proposals would update the Supplemental Coverage from Space (SCS) framework and harmonize SCS and Mobile Satellite Spectrum (MSS) rules. This Notice of Proposed Rulemaking (NPRM) proposes to make additional spectrum available for SCS and to introduce operational flexibility by eliminating burdensome SCS requirements. The NPRM maintains existing SCS satellite licensing requirements, seeks comment on allowing SCS operators to lease, assign, and transfer control of SCS licenses, and proposes and seeks comment on revised SCS technical rules. The NPRM also proposes to transition existing SCS authorizations to the modernized SCS framework and to establish D2D performance requirements for both SCS and MSS licenses.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25973/unleashing-licensed-spectrum-for-direct-to-device-single-network-future-supplemental-coverage-from",
-      "agencies": [
-        {
-          "name": "Federal Communications Commission",
-          "slug": "federal-communications-commission"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25972",
-      "publication_date": "2026-12-21",
-      "title": "Responsibilities of Sponsors and Investigators for Clinical Investigations of Drugs and Biological Products",
-      "type": "Proposed Rule",
-      "abstract": "The Food and Drug Administration (FDA, Agency, or we) is proposing to amend the regulations governing the conduct of clinical investigations of drugs and biological products. If finalized, the proposed rule will revise the responsibilities of sponsors and clinical investigators to reflect the modern clinical research ecosystem with a focus on the quality of clinical investigations. The proposed rule is intended to help ensure the rights, safety, and welfare of participants and the reliability of clinical investigation results while facilitating innovation and efficiency in the conduct of those investigations.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25972/responsibilities-of-sponsors-and-investigators-for-clinical-investigations-of-drugs-and-biological",
-      "agencies": [
-        {
-          "name": "Health and Human Services Department",
-          "slug": "health-and-human-services-department"
-        },
-        {
-          "name": "Food and Drug Administration",
-          "slug": "food-and-drug-administration"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25971",
-      "publication_date": "2026-12-21",
-      "title": "Federal Management Regulation; Disposition of Federal Firearms",
+      "document_number": "2026-26100",
+      "publication_date": "2026-12-22",
+      "title": "Removal of Regulations Relating to the Irish Peace Process Cultural Exchange and Training Program",
       "type": "Rule",
-      "abstract": "GSA is amending the Federal Management Regulation (FMR) to revise requirements governing the destruction of certain Federal firearms. This final rule instructs executive agencies not to destroy operable firearms classified under Federal Supply Class 1005, Guns, through 30mm (FSC 1005), that are excess or surplus to Federal needs, while GSA develops additional disposition procedures. This rule does not prohibit the destruction of firearms that are required to be destroyed by law or that are permanently inoperable, unserviceable, unsafe, damaged beyond repair, or otherwise unsuitable for disposition by means other than destruction.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25971/federal-management-regulation-disposition-of-federal-firearms",
+      "abstract": "The Department of Homeland Security (DHS) is removing regulations related to the Irish Peace Process and Cultural Training Program, which was established on October 30, 1998 and expired on September 30, 2008.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26100/removal-of-regulations-relating-to-the-irish-peace-process-cultural-exchange-and-training-program",
       "agencies": [
         {
-          "name": "General Services Administration",
-          "slug": "general-services-administration"
+          "name": "Homeland Security Department",
+          "slug": "homeland-security-department"
         }
       ]
     },
     {
-      "document_number": "2026-25965",
-      "publication_date": "2026-12-21",
-      "title": "Fisheries of the Northeastern United States; Framework Adjustments to Northeast Multispecies, Monkfish, Northeast Skate Complex, and Atlantic Herring Fisheries; 2025 Essential Fish Habitat Designations",
-      "type": "Proposed Rule",
-      "abstract": "This action proposes implementing the New England Fishery Management Council's Framework Adjustment to revise Essential Fish Habitat designations for all life history stages of Atlantic herring, monkfish, Atlantic cod, smooth skate, thorny skate, barndoor skate, little skate, winter skate, clearnose skate, and rosette skate. This rule would adjust the Northeast Multispecies, Monkfish, Northeast Skate Complex and Atlantic Herring fishery management plans. This would establish new skate egg designations, remove deep continental slope habitats for smooth and thorny skates, eliminate peripheral EFH for Atlantic cod in isolated offshore areas of the Mid-Atlantic Bight, and replace the former coarse, inshore estuary-wide designations.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25965/fisheries-of-the-northeastern-united-states-framework-adjustments-to-northeast-multispecies-monkfish",
-      "agencies": [
-        {
-          "name": "Commerce Department",
-          "slug": "commerce-department"
-        },
-        {
-          "name": "National Oceanic and Atmospheric Administration",
-          "slug": "national-oceanic-and-atmospheric-administration"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25963",
-      "publication_date": "2026-12-21",
-      "title": "Atlantic Highly Migratory Species; Pelagic and Demersal Indicator Species Regulations",
+      "document_number": "2026-26085",
+      "publication_date": "2026-12-22",
+      "title": "Home Mortgage Disclosure (Regulation C) Adjustment to Asset-Size Exemption Threshold",
       "type": "Rule",
-      "abstract": "In this final rule, NMFS removes the regulations regarding the pelagic and demersal indicator species lists in the Atlantic highly migratory species (HMS) pelagic and bottom longline fisheries. The term \"indicator species\" in this action refers to indicating the type of fishing gear used in HMS restricted areas and is not related in any way to ecosystem or environmental indicator species. These changes would directly impact pelagic and bottom longline fishermen who hold HMS fishing permits and fish in gear restricted areas designated in the HMS regulations. The purpose of this action is to increase fishing flexibilities, remove regulatory inefficiencies, and optimize the ability of pelagic and bottom longline fisheries to harvest available quotas to the extent practicable while still achieving fishery management and conservation goals.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25963/atlantic-highly-migratory-species-pelagic-and-demersal-indicator-species-regulations",
+      "abstract": "The Consumer Financial Protection Bureau (Bureau) is amending official commentary interpreting requirements of the Bureau's Regulation C to reflect the asset-size exemption threshold for banks, savings associations, and credit unions based on the annual percentage change in the average of the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W). Based on the 3.5 average percent increase in the CPI-W for the 12-month period ending November 2026, the exemption threshold is adjusted to $61 million from $59 million. Institutions with assets of $61 million or less as of December 31, 2026, are exempt from collecting data in 2027.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26085/home-mortgage-disclosure-regulation-c-adjustment-to-asset-size-exemption-threshold",
       "agencies": [
         {
-          "name": "Commerce Department",
-          "slug": "commerce-department"
-        },
-        {
-          "name": "National Oceanic and Atmospheric Administration",
-          "slug": "national-oceanic-and-atmospheric-administration"
+          "name": "Consumer Financial Protection Bureau",
+          "slug": "consumer-financial-protection-bureau"
         }
       ]
     },
     {
-      "document_number": "2026-25962",
-      "publication_date": "2026-12-21",
-      "title": "Heavy-Walled Rectangular Welded Carbon Steel Pipes and Tubes From Mexico: Final Results of Antidumping Duty Changed Circumstances Review",
-      "type": "Notice",
-      "abstract": "On October 26, 2026, the U.S. Department of Commerce (Commerce) published the Initiation and Preliminary Results of the changed circumstances review (CCR) of the antidumping duty (AD) order on heavy-walled rectangular welded carbon steel pipes and tubes (HWR) from Mexico. For these final results, Commerce continues to find that Perfiles LM, S.A. de C.V. (PLM) is the successor-in-interest to Perfiles y Herrajes LM, S.A. de C.V. (PyH).",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25962/heavy-walled-rectangular-welded-carbon-steel-pipes-and-tubes-from-mexico-final-results-of",
-      "agencies": [
-        {
-          "name": "Commerce Department",
-          "slug": "commerce-department"
-        },
-        {
-          "name": "International Trade Administration",
-          "slug": "international-trade-administration"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25961",
-      "publication_date": "2026-12-21",
-      "title": "Marine Mammals and Endangered Species",
-      "type": "Notice",
-      "abstract": "Notice is hereby given that permit amendments have been issued under the Marine Mammal Protection Act (MMPA) and the Endangered Species Act (ESA), as applicable.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25961/marine-mammals-and-endangered-species",
-      "agencies": [
-        {
-          "name": "Commerce Department",
-          "slug": "commerce-department"
-        },
-        {
-          "name": "National Oceanic and Atmospheric Administration",
-          "slug": "national-oceanic-and-atmospheric-administration"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25960",
-      "publication_date": "2026-12-21",
-      "title": "Certain Freight Rail Couplers and Parts Thereof From Mexico: Preliminary Results and Rescission, in Part, of Antidumping Duty Administrative Review; 2024-2025",
-      "type": "Notice",
-      "abstract": "The U.S. Department of Commerce (Commerce) preliminarily determines that Amsted Rail Company, Inc.; ASF-K de Mexico, S. de R.L. de C.V. (Amsted) made sales of subject merchandise at less than normal value (NV) during the period of review (POR), November 1, 2024, through October 31, 2025. In addition, we are rescinding the review with respect to 22 companies. Interested parties are invited to comment on these preliminary results of review.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25960/certain-freight-rail-couplers-and-parts-thereof-from-mexico-preliminary-results-and-rescission-in",
-      "agencies": [
-        {
-          "name": "Commerce Department",
-          "slug": "commerce-department"
-        },
-        {
-          "name": "International Trade Administration",
-          "slug": "international-trade-administration"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25959",
-      "publication_date": "2026-12-21",
-      "title": "Reef Fish Fishery of the Gulf of America; Partial Holdback of Commercial Quota for the Deep-Water Grouper Complex",
-      "type": "Rule",
-      "abstract": "NMFS issues this temporary rule to withhold a portion of the commercial allocation of deep-water grouper (DWG) for the 2027 fishing year in anticipation of the implementation of Amendment 58B to the Fishery Management Plan for the Reef Fish Resources of the Gulf (FMP). If approved and implemented, Amendment 58B would, in part, prevent overfishing of yellowedge grouper and reduce the DWG commercial annual catch limit (ACL) and commercial quota. This temporary rule will withhold a portion of the distribution of DWG individual fishing quota (IFQ) allocation on January 1, 2027, to shareholders in the Groupers and Tilefishes IFQ (GT-IFQ) program in the amount equal to the anticipated reduction in the commercial quota.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25959/reef-fish-fishery-of-the-gulf-of-america-partial-holdback-of-commercial-quota-for-the-deep-water",
-      "agencies": [
-        {
-          "name": "Commerce Department",
-          "slug": "commerce-department"
-        },
-        {
-          "name": "National Oceanic and Atmospheric Administration",
-          "slug": "national-oceanic-and-atmospheric-administration"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25958",
-      "publication_date": "2026-12-21",
-      "title": "Potassium Phosphate Salts from China; Determinations",
-      "type": "Notice",
-      "abstract": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25958/potassium-phosphate-salts-from-china-determinations",
-      "agencies": [
-        {
-          "name": "International Trade Commission",
-          "slug": "international-trade-commission"
-        },
-        {
-          "name": null,
-          "slug": null
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25957",
-      "publication_date": "2026-12-21",
-      "title": "Certain Wireless Communication Devices and Components Thereof; Notice of a Commission Determination to Review in Part a Final Initial Determination Finding No Violation; Commission Final Determination Finding No Violation of Section 337; Termination of the Investigation",
-      "type": "Notice",
-      "abstract": "Notice is hereby given that the U.S. International Trade Commission (\"Commission\") has determined to review in part a final initial determination (\"FID\") of the presiding administrative law judge (\"ALJ\"), finding no violation of section 337. On review, the Commission affirms the FID's finding that there has been no violation of section 337. The investigation is terminated.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25957/certain-wireless-communication-devices-and-components-thereof-notice-of-a-commission-determination",
-      "agencies": [
-        {
-          "name": "International Trade Commission",
-          "slug": "international-trade-commission"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25956",
-      "publication_date": "2026-12-21",
-      "title": "Foreign-Trade Zone (FTZ) 31, Notification of Proposed Production Activity; Traxys North America; (Ferromanganese Briquettes); Granite City, Illinois",
-      "type": "Notice",
-      "abstract": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25956/foreign-trade-zone-ftz-31-notification-of-proposed-production-activity-traxys-north-america",
-      "agencies": [
-        {
-          "name": "Commerce Department",
-          "slug": "commerce-department"
-        },
-        {
-          "name": "Foreign-Trade Zones Board",
-          "slug": "foreign-trade-zones-board"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25955",
-      "publication_date": "2026-12-21",
-      "title": "Establishment and Amendment of United States Area Navigation Routes T-356, T-358, T-398, and T-582; Eastern United States",
+      "document_number": "2026-26084",
+      "publication_date": "2026-12-22",
+      "title": "Safety Management Safety Data, Designating Certain Safety Management System (SMS) Related Reports, Data, and Information Protected From Public Disclosure When Voluntarily Submitted to FAA",
       "type": "Proposed Rule",
-      "abstract": "This action proposes to establish United States Area Navigation (RNAV) Route T-582 and amend RNAV Routes T-356, T-358, and T-398 in the eastern United States. The FAA is proposing this action to improve the safety and efficiency of Instrument Flight Rule (IFR) operations in and around the Charlotte, NC airspace.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25955/establishment-and-amendment-of-united-states-area-navigation-routes-t-356-t-358-t-398-and-t-582",
+      "abstract": "The FAA proposes to designate certain Safety Management System (SMS) reports, data, and information as protected from public disclosure when an aviation organization voluntarily provides the information to the agency. Specifically, the FAA proposes to expand information protections under the United States Code (U.S.C.) of voluntarily-provided SMS-related data and designate it as protected using FAA regulations. This proposed designation also describes requirements for protecting SMS-related information that airports certificated under FAA regulations provide to the FAA. This notification will also discuss the protections of SMS data under the U.S.C. Finally, this notification establishes the process for submitting information to the FAA that will be protected from public disclosure.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26084/safety-management-safety-data-designating-certain-safety-management-system-sms-related-reports-data",
       "agencies": [
         {
           "name": "Transportation Department",
@@ -252,80 +48,98 @@
       ]
     },
     {
-      "document_number": "2026-25954",
-      "publication_date": "2026-12-21",
-      "title": "Paper File Folders From the People's Republic of China: Initiation of Circumvention Inquiries on the Antidumping Duty Order",
+      "document_number": "2026-26083",
+      "publication_date": "2026-12-22",
+      "title": "Notice of Proposed CERCLA Section 122(h)(1) Settlement Agreement for Recovery of Response Costs; Great Kills Park, Gateway National Recreation Area, New York",
       "type": "Notice",
-      "abstract": "In response to requests from the Coalition of Domestic Folder Manufacturers (the requester), the U.S. Department of Commerce (Commerce) is initiating country-wide circumvention inquiries to determine whether imports of paper file folders (file folders) completed in Malaysia and Thailand (collectively, the third countries) using paperboard manufactured in the People's Republic of China (China) are circumventing the antidumping duty (AD) order on file folders from China.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25954/paper-file-folders-from-the-peoples-republic-of-china-initiation-of-circumvention-inquiries-on-the",
+      "abstract": "In accordance with the Comprehensive Environmental Response, Compensation, and Liability Act of 1980, as amended (\"CERCLA\"), notice is hereby given by the United States Department of the Interior, National Park Service (\"NPS\"), of a proposed cost recovery settlement agreement pursuant to CERCLA with the City of New York for past and future response costs related to the Great Kills Park Site located in Gateway National Recreation Area, New York.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26083/notice-of-proposed-cercla-section-122h1-settlement-agreement-for-recovery-of-response-costs-great",
       "agencies": [
         {
-          "name": "Commerce Department",
-          "slug": "commerce-department"
+          "name": "Interior Department",
+          "slug": "interior-department"
         },
         {
-          "name": "International Trade Administration",
-          "slug": "international-trade-administration"
+          "name": "National Park Service",
+          "slug": "national-park-service"
         }
       ]
     },
     {
-      "document_number": "2026-25953",
-      "publication_date": "2026-12-21",
-      "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Juneau International Airport Rock Dump Fuel Terminal Reconstruction Project in Juneau, Alaska",
+      "document_number": "2026-26082",
+      "publication_date": "2026-12-22",
+      "title": "Notice of Proposed CERCLA Section 122(h)(1) Settlement Agreement for Recovery of Response Costs; Dead Horse Bay Site and Spring Creek Park Site, Gateway National Recreation Area, New York",
       "type": "Notice",
-      "abstract": "NMFS has received a request from Petro Marine (PM) for the reissuance of a previously issued incidental harassment authorization (IHA). The initial IHA authorized take of marine mammals, by harassment, incidental to construction activities associated with the Juneau International Airport (JNU) Rock Dump Fuel Terminal Reconstruction Project. None of the work for which take was authorized in the initial IHA has been conducted. The scope of the activities and anticipated effects, authorized take numbers, and the required mitigation, monitoring, and reporting remain the same. Upon request from PM, NMFS is reissuing the IHA with new effective dates.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25953/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to",
+      "abstract": "In accordance with the Comprehensive Environmental Response, Compensation, and Liability Act of 1980, as amended (\"CERCLA\"), notice is hereby given by the United States Department of the Interior, National Park Service (\"NPS\"), of a proposed cost recovery settlement agreement pursuant to CERCLA with the City of New York for past and future response costs related to the Dead Horse Bay Site and the Spring Creek Park Site located in Gateway National Recreation Area, New York.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26082/notice-of-proposed-cercla-section-122h1-settlement-agreement-for-recovery-of-response-costs-dead",
       "agencies": [
         {
-          "name": "Commerce Department",
-          "slug": "commerce-department"
+          "name": "Interior Department",
+          "slug": "interior-department"
         },
         {
-          "name": "National Oceanic and Atmospheric Administration",
-          "slug": "national-oceanic-and-atmospheric-administration"
+          "name": "National Park Service",
+          "slug": "national-park-service"
         }
       ]
     },
     {
-      "document_number": "2026-25952",
-      "publication_date": "2026-12-21",
-      "title": "Duke Energy Progress, LLC.; Brunswick Steam Electric Plant, Units 1 and 2; Subsequent License Renewal Application",
+      "document_number": "2026-26081",
+      "publication_date": "2026-12-22",
+      "title": "Name of Information Collection: Community Surveys on Noise From a Supersonic Plane",
       "type": "Notice",
-      "abstract": "The U.S. Nuclear Regulatory Commission (NRC, the Commission) is considering an application for the subsequent license renewal of Renewed Facility Operating License Nos. DPR-71 and DPR-62, which authorizes Duke Energy Progress, LLC, (DEP, the applicant) to operate Brunswick Steam Electric Plant (BSEP), Units 1 and 2. The current operating license for Brunswick Steam Electric Plant, Unit 1, expires on September 8, 2036, and Unit 2 expires on December 27, 2034. Because the application contains Sensitive Unclassified Non-Safeguards Information (SUNSI), this notice includes an order that imposes procedures to obtain access to SUNSI for contention preparation.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25952/duke-energy-progress-llc-brunswick-steam-electric-plant-units-1-and-2-subsequent-license-renewal",
+      "abstract": "NASA, as part of its continuing effort to reduce paperwork and respondent burden, under the Paperwork Reduction Act (PRA), invites the general public and other Federal agencies to take this opportunity to comment on proposed and/or continuing information collections.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26081/name-of-information-collection-community-surveys-on-noise-from-a-supersonic-plane",
       "agencies": [
         {
-          "name": "Nuclear Regulatory Commission",
-          "slug": "nuclear-regulatory-commission"
+          "name": "National Aeronautics and Space Administration",
+          "slug": "national-aeronautics-and-space-administration"
         }
       ]
     },
     {
-      "document_number": "2026-25951",
-      "publication_date": "2026-12-21",
-      "title": "Foreign-Trade Zone (FTZ) 265, Notification of Proposed Production Activity; Unimacts Company; (Steel Tubes and Tube Splices); Conroe, Texas",
-      "type": "Notice",
-      "abstract": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25951/foreign-trade-zone-ftz-265-notification-of-proposed-production-activity-unimacts-company-steel-tubes",
+      "document_number": "2026-26080",
+      "publication_date": "2026-12-22",
+      "title": "Cost of Living Adjustment to Royalty Rates for New Subscription Services Statutory License",
+      "type": "Rule",
+      "abstract": "The Copyright Royalty Judges (\"Judges\") announce a cost of living adjustment (\"COLA\") in the royalty rates that new subscription services pay for eligible transmissions pursuant to the statutory licenses for the public performance of and for the making of ephemeral reproductions of sound recordings.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26080/cost-of-living-adjustment-to-royalty-rates-for-new-subscription-services-statutory-license",
       "agencies": [
         {
-          "name": "Commerce Department",
-          "slug": "commerce-department"
+          "name": "Library of Congress",
+          "slug": "library-of-congress"
         },
         {
-          "name": "Foreign-Trade Zones Board",
-          "slug": "foreign-trade-zones-board"
+          "name": "Copyright Royalty Board",
+          "slug": "copyright-royalty-board"
         }
       ]
     },
     {
-      "document_number": "2026-25950",
-      "publication_date": "2026-12-21",
+      "document_number": "2026-26079",
+      "publication_date": "2026-12-22",
+      "title": "Solicitation of Proposals for New and Modified Safe Harbors and Special Fraud Alerts",
+      "type": "Proposed Rule",
+      "abstract": "In accordance with section 205 of the Health Insurance Portability and Accountability Act of 1996 (HIPAA), this annual notification solicits proposals and recommendations for developing new, or modifying existing, safe harbor provisions under section 1128B(b) of the Social Security Act (the Act), the Federal anti-kickback statute, as well as developing new OIG Special Fraud Alerts.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26079/solicitation-of-proposals-for-new-and-modified-safe-harbors-and-special-fraud-alerts",
+      "agencies": [
+        {
+          "name": "Health and Human Services Department",
+          "slug": "health-and-human-services-department"
+        },
+        {
+          "name": null,
+          "slug": null
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26078",
+      "publication_date": "2026-12-22",
       "title": "Agency Information Collection Activities: Submission for OMB Review; Comment Request",
       "type": "Notice",
       "abstract": "The Centers for Medicare & Medicaid Services (CMS) is announcing an opportunity for the public to comment on CMS' intention to collect information from the public. Under the Paperwork Reduction Act of 1995 (PRA), federal agencies are required to publish notice in the Federal Register concerning each proposed collection of information, including each proposed extension or reinstatement of an existing collection of information, and to allow a second opportunity for public comment on the notice. Interested persons are invited to send comments regarding the burden estimate or any other aspect of this collection of information, including the necessity and utility of the proposed information collection for the proper performance of the agency's functions, the accuracy of the estimated burden, ways to enhance the quality, utility, and clarity of the information to be collected, and the use of automated collection techniques or other forms of information technology to minimize the information collection burden.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25950/agency-information-collection-activities-submission-for-omb-review-comment-request",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26078/agency-information-collection-activities-submission-for-omb-review-comment-request",
       "agencies": [
         {
           "name": "Health and Human Services Department",
@@ -338,26 +152,154 @@
       ]
     },
     {
-      "document_number": "2026-25949",
-      "publication_date": "2026-12-21",
-      "title": "TenGrove ETF Trust and TenGrove LLC",
+      "document_number": "2026-26077",
+      "publication_date": "2026-12-22",
+      "title": "Notice of OFAC Sanctions Action",
       "type": "Notice",
-      "abstract": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25949/tengrove-etf-trust-and-tengrove-llc",
+      "abstract": "The U.S. Department of the Treasury's Office of Foreign Assets Control (OFAC) is publishing updates to the identifying information of one person currently included on OFAC's Specially Designated Nationals and Blocked Persons List (SDN List) whose property and interests in property remain blocked.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26077/notice-of-ofac-sanctions-action",
       "agencies": [
         {
-          "name": "Securities and Exchange Commission",
-          "slug": "securities-and-exchange-commission"
+          "name": "Treasury Department",
+          "slug": "treasury-department"
+        },
+        {
+          "name": "Foreign Assets Control Office",
+          "slug": "foreign-assets-control-office"
         }
       ]
     },
     {
-      "document_number": "2026-25948",
-      "publication_date": "2026-12-21",
-      "title": "Administrative Declaration of an Economic Injury Disaster for the State of NEW JERSEY",
+      "document_number": "2026-26076",
+      "publication_date": "2026-12-22",
+      "title": "Revisions to the Safety and Environmental Management Systems Regulations",
+      "type": "Proposed Rule",
+      "abstract": "The Department of the Interior (DOI), through the Marine Minerals Administration (MMA), is proposing to update the Safety and Environmental Management Systems (SEMS) regulations. This includes updating four documents previously incorporated by reference (IBR) and adding two new IBR documents, along with modifications to the regulatory text to reinforce risk awareness and controls, which are emphasized in the updated documents. Additionally, this rule addresses recommendations from the Government Accountability Office (GAO) report \"Offshore Oil and Gas: Strategy Urgently Needed to Address Cybersecurity Risks to Infrastructure\" (GAO-23-105789) regarding cybersecurity risks by ensuring operators adequately mitigate risks to operational technology.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26076/revisions-to-the-safety-and-environmental-management-systems-regulations",
+      "agencies": [
+        {
+          "name": "Interior Department",
+          "slug": "interior-department"
+        },
+        {
+          "name": "Safety and Environmental Enforcement Bureau",
+          "slug": "safety-and-environmental-enforcement-bureau"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26075",
+      "publication_date": "2026-12-22",
+      "title": "Notice of Department of State Sanctions Action",
       "type": "Notice",
-      "abstract": "This is notice of an Economic Injury Disaster Loan (EIDL) declaration for the state of NEW JERSEY dated December 16, 2026. Incident: Union County Fire.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25948/administrative-declaration-of-an-economic-injury-disaster-for-the-state-of-new-jersey",
+      "abstract": "The U.S. Department of State is publishing the name of one entity that has been removed from the Department of the Treasury's List of Specially Designated Nationals and Blocked Persons (SDN List), administered by the Office of Foreign Assets Control (OFAC).",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26075/notice-of-department-of-state-sanctions-action",
+      "agencies": [
+        {
+          "name": "State Department",
+          "slug": "state-department"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26074",
+      "publication_date": "2026-12-22",
+      "title": "Reducing Bureaucracy and Burden in the Child Care and Development Fund (CCDF)",
+      "type": "Proposed Rule",
+      "abstract": "This NPRM proposes to remove and replace the Child Care and Development Fund (CCDF) Regulations, last revised in May 2026. If finalized, the revised CCDF Regulations would significantly reduce Federal bureaucratic burden on States, Territories, and Tribes; reduce unnecessary duplication of CCDF regulations with Federal statute and other regulations; continue to protect health and safety in child care settings; increase child care options for parents; and increase program integrity to ensure that CCDF funds are going to eligible children and providers.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26074/reducing-bureaucracy-and-burden-in-the-child-care-and-development-fund-ccdf",
+      "agencies": [
+        {
+          "name": "Health and Human Services Department",
+          "slug": "health-and-human-services-department"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26073",
+      "publication_date": "2026-12-22",
+      "title": "DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials; Correction",
+      "type": "Rule",
+      "abstract": "The Bureau of Industry and Security (BIS) is publishing this correction to the temporary final rule \"DPAS Directive Allocation Order and Additional Requirements for Recoverable Critical Minerals and Materials\" (DPAS Rule) to clarify the black mass items covered under that rule and to add definitions for lithium-ion battery scrap and end- of-life lithium-ion battery. Specifically, BIS is amending the definition of black mass to include whole end-of-life lithium-ion batteries as well as lithium-ion battery scrap in a processed form. Previously, the definition of black mass inadvertently only referenced shredded lithium-ion battery scrap. In addition, BIS is revising the list of information companies should provide when requesting a DPAS license to support more efficient reviews of such requests. The additional information includes items such as the Schedule B code, material description, and material quantity and value. BIS invites the public to submit comments on whether any additional sales requirements are necessary or appropriate to promote the national defense.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26073/dpas-directive-allocation-order-and-additional-requirements-for-recoverable-critical-minerals-and",
+      "agencies": [
+        {
+          "name": "Commerce Department",
+          "slug": "commerce-department"
+        },
+        {
+          "name": "Industry and Security Bureau",
+          "slug": "industry-and-security-bureau"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26072",
+      "publication_date": "2026-12-22",
+      "title": "Reexport Retransfer Exemption and General Licenses",
+      "type": "Rule",
+      "abstract": "This rule implements changes to the International Traffic in Arms Regulations (ITAR) in support of the President's Executive Order 14268 of April 9, 2025, \"Reforming Foreign Defense Sales to Improve Speed and Accountability\", and Executive Order 14383 of February 6, 2026, \"Establishing an America First Arms Transfer Strategy\". This rule reduces the regulatory burden on U.S. exporters and their foreign industry partners in the sale and delivery of U.S.-origin defense articles and defense services. Improvements to the reexport and retransfer exemption for certain countries are designed to bolster the U.S. defense industrial base's competitiveness in the global supply chain. A new general license (GL) framework will embed a prior GL pilot program's concept into the regulations and allow for increased speed and flexibility in licensing approvals. The Department seeks public comment on these changes.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26072/reexport-retransfer-exemption-and-general-licenses",
+      "agencies": [
+        {
+          "name": "State Department",
+          "slug": "state-department"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26071",
+      "publication_date": "2026-12-22",
+      "title": "Agency Information Collection Activities: Proposed Request",
+      "type": "Notice",
+      "abstract": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26071/agency-information-collection-activities-proposed-request",
+      "agencies": [
+        {
+          "name": "Social Security Administration",
+          "slug": "social-security-administration"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26070",
+      "publication_date": "2026-12-22",
+      "title": "Small Entity Size Standards Under the Regulatory Flexibility Act",
+      "type": "Notice",
+      "abstract": "The Surface Transportation Board proposes to define \"small business\" for purposes of Regulatory Flexibility Act analyses of rail carriers as a rail carrier classified as a Class II or Class III rail carrier under 49 CFR part 1201, General Instructions 1-1.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26070/small-entity-size-standards-under-the-regulatory-flexibility-act",
+      "agencies": [
+        {
+          "name": "Surface Transportation Board",
+          "slug": "surface-transportation-board"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26069",
+      "publication_date": "2026-12-22",
+      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Clinical Trial Enrollment Action Plans for Clinical Studies",
+      "type": "Notice",
+      "abstract": "The Food and Drug Administration (FDA or we) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26069/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
+      "agencies": [
+        {
+          "name": "Health and Human Services Department",
+          "slug": "health-and-human-services-department"
+        },
+        {
+          "name": "Food and Drug Administration",
+          "slug": "food-and-drug-administration"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26068",
+      "publication_date": "2026-12-22",
+      "title": "Revised Updated Minimum Performance Standards for Commercialization for Firms That Receive Funding Through the Small Business Innovation Research (SBIR) and Small Business Technology Transfer (STTR) Programs",
+      "type": "Notice",
+      "abstract": "The U.S. Small Business Administration (SBA) approves an updated system and minimum performance standard for commercialization established by the agencies that participate in the Small Business Innovation Research (SBIR) and Small Business Technology Transfer (STTR) programs. This commercialization benchmark establishes a minimum share of annual revenue that a Small Business Concern (SBC) must derive from sources other than SBIR or STTR program funding in order to remain eligible for a new Phase I or Direct-to-Phase II award, where that SBC has received more than 25 Phase II awards during the five most recently completed Federal fiscal years. The revised benchmark will supersede the benchmark announced at 78 FR 48537 and 78 FR 59410. This requirement is issued under the authority of Section 9 of the Small Business Act. This is a revised notice which supersedes the notice published September 2, 2026 in 91 FR 56536. This notice responds to public comments on the proposed standard published September 2, 2026 (91 FR 56536) and adopts the system and standard with changes. This notice also supersedes any guidance or references to previous minimum performance standards for commercialization.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26068/revised-updated-minimum-performance-standards-for-commercialization-for-firms-that-receive-funding",
       "agencies": [
         {
           "name": "Small Business Administration",
@@ -366,30 +308,98 @@
       ]
     },
     {
-      "document_number": "2026-25946",
-      "publication_date": "2026-12-21",
-      "title": "Notice of an Extension of a Currently Approved Information Collection: OMB No.: 0575-0043, Self-Help Technical Assistance Grants",
+      "document_number": "2026-26067",
+      "publication_date": "2026-12-22",
+      "title": "Market Barriers to Hydropower; Notice of Technical Conference",
       "type": "Notice",
-      "abstract": "In accordance with the Paperwork Reduction Act of 1995, this notice announces the intention of the Rural Housing Service (RHS) to request an extension for a currently approved information collection in support of the program for Self-Help Technical Assistance Grants.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25946/notice-of-an-extension-of-a-currently-approved-information-collection-omb-no-0575-0043-self-help",
+      "abstract": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26067/market-barriers-to-hydropower-notice-of-technical-conference",
       "agencies": [
         {
-          "name": "Agriculture Department",
-          "slug": "agriculture-department"
+          "name": "Energy Department",
+          "slug": "energy-department"
         },
         {
-          "name": "Rural Housing Service",
-          "slug": "rural-housing-service"
+          "name": "Federal Energy Regulatory Commission",
+          "slug": "federal-energy-regulatory-commission"
         }
       ]
     },
     {
-      "document_number": "2026-25945",
-      "publication_date": "2026-12-21",
-      "title": "Notice Announcing Upward Bound Program Competition",
+      "document_number": "2026-26066",
+      "publication_date": "2026-12-22",
+      "title": "Notice of Intent To Designate as Abandoned Capehart Industries, Inc. Supplemental Type Certificates",
       "type": "Notice",
-      "abstract": "The Employment and Training Administration at the U.S. Department of Labor (DOL) is soliciting applications in support of the administration of the Fiscal Year (FY) 2027 Upward Bound program, Assistance Listing Number (ALN) 84.047A, on behalf of the U.S. Department of Education (ED).",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25945/notice-announcing-upward-bound-program-competition",
+      "abstract": "This notice announces the FAA's intent to designate Capehart Industries, Inc., Supplemental Type Certificate (STC) Nos. SA8922SW and SE8687SW as abandoned and make the related engineering data available upon request. The FAA has received a request to provide engineering data concerning these STCs. The FAA has been unsuccessful in contacting Capehart Industries, Inc., concerning these STCs. This action is intended to enhance aviation safety.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26066/notice-of-intent-to-designate-as-abandoned-capehart-industries-inc-supplemental-type-certificates",
+      "agencies": [
+        {
+          "name": "Transportation Department",
+          "slug": "transportation-department"
+        },
+        {
+          "name": "Federal Aviation Administration",
+          "slug": "federal-aviation-administration"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26065",
+      "publication_date": "2026-12-22",
+      "title": "Random Drug and Alcohol Testing Percentage Rates of Covered Aviation Employees for the Period of January 1, 2027, Through December 31, 2027",
+      "type": "Notice",
+      "abstract": "The FAA has determined that the minimum random drug and alcohol testing percentage rates for the period January 1, 2027, through December 31, 2027, will remain at 25 percent of safety- sensitive employees for random drug testing and 10 percent of safety- sensitive employees for random alcohol testing.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26065/random-drug-and-alcohol-testing-percentage-rates-of-covered-aviation-employees-for-the-period-of",
+      "agencies": [
+        {
+          "name": "Transportation Department",
+          "slug": "transportation-department"
+        },
+        {
+          "name": "Federal Aviation Administration",
+          "slug": "federal-aviation-administration"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26063",
+      "publication_date": "2026-12-22",
+      "title": "North American Free Trade Agreement (NAFTA), Article 1904; Binational Panel Review: Notice of Completion of Panel Review",
+      "type": "Notice",
+      "abstract": "In accordance with Rules 78 and 80 of the NAFTA Rules of Procedure for Article 1904 Binational Panel Reviews, the Certain Softwood Lumber Products from Canada: Final Affirmative Less Than Fair Value Determination (Secretariat File Number: USA-CDA-2017-1904-03) Panel Review has completed and the panelists are discharged from their duties effective December 18, 2026.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26063/north-american-free-trade-agreement-nafta-article-1904-binational-panel-review-notice-of-completion",
+      "agencies": [
+        {
+          "name": "Commerce Department",
+          "slug": "commerce-department"
+        },
+        {
+          "name": "International Trade Administration",
+          "slug": "international-trade-administration"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26062",
+      "publication_date": "2026-12-22",
+      "title": "COSCO Shipping Lines Co., Ltd.-Investigation for Compliance With 46 U.S.C. 41102(c) and 41104(a) Under the Charge Complaint Procedures of 46 U.S.C. 41310",
+      "type": "Notice",
+      "abstract": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26062/cosco-shipping-lines-co-ltd-investigation-for-compliance-with-46-usc-41102c-and-41104a-under-the",
+      "agencies": [
+        {
+          "name": "Federal Maritime Commission",
+          "slug": "federal-maritime-commission"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26061",
+      "publication_date": "2026-12-22",
+      "title": "Agency Information Collection Activities; Comment Request; eZ-Audit: Electronic Submission of 90/10 Revenue Attestations for Proprietary Institutions",
+      "type": "Notice",
+      "abstract": "In accordance with the Paperwork Reduction Act (PRA) of 1995, the Department is proposing an extension without change of a currently approved information collection request (ICR).",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26061/agency-information-collection-activities-comment-request-ez-audit-electronic-submission-of-9010",
       "agencies": [
         {
           "name": "Education Department",
@@ -398,12 +408,44 @@
       ]
     },
     {
-      "document_number": "2026-25944",
-      "publication_date": "2026-12-21",
-      "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher Vessels Greater Than or Equal to 50 Feet Length Overall Using Hook-and-Line Gear in the Central Regulatory Area of the Gulf of Alaska",
+      "document_number": "2026-26060",
+      "publication_date": "2026-12-22",
+      "title": "Air Compressors From China, Malaysia, and Vietnam; Scheduling of the Final Phase of Countervailing Duty and Antidumping Duty Investigations",
+      "type": "Notice",
+      "abstract": "The Commission hereby gives notice of the scheduling of the final phase of countervailing duty and antidumping duty investigation Nos. 701-TA-794-796 and 731-TA-1790-1792 (Final) pursuant to the Tariff Act of 1930 to determine whether an industry in the United States is materially injured or threatened with material injury, or the establishment of an industry in the United States is materially retarded, by reason of imports of air compressors from China, Malaysia, and Vietnam, provided for in subheading 8414.80.16 of the Harmonized Tariff Schedule of the United States, preliminarily determined by the Department of Commerce (\"Commerce\") to be subsidized and sold at less-than-fair-value.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26060/air-compressors-from-china-malaysia-and-vietnam-scheduling-of-the-final-phase-of-countervailing-duty",
+      "agencies": [
+        {
+          "name": "International Trade Commission",
+          "slug": "international-trade-commission"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26059",
+      "publication_date": "2026-12-22",
+      "title": "Purchased/Referred Care Delivery Area (PRCDA) Listing Calendar Year 2026",
+      "type": "Notice",
+      "abstract": "The Indian Health Service (IHS) is publishing an updated list of Purchased/Referred Care Delivery Areas (PRCDAs). The PRCDAs identify the geographic areas used, in part, to determine eligibility for Purchased/Referred Care (PRC) services. This notice updates and consolidates the current PRCDA list to reflect applicable statutory designations, administrative designations and redesignations, and other updates since the previous publication.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26059/purchasedreferred-care-delivery-area-prcda-listing-calendar-year-2026",
+      "agencies": [
+        {
+          "name": "Health and Human Services Department",
+          "slug": "health-and-human-services-department"
+        },
+        {
+          "name": "Indian Health Service",
+          "slug": "indian-health-service"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26058",
+      "publication_date": "2026-12-22",
+      "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Inseason Adjustment to the 2027 Bering Sea and Aleutian Islands Pollock, Atka Mackerel, and Pacific Cod Total Allowable Catch Amounts",
       "type": "Rule",
-      "abstract": "NMFS is opening directed fishing for Pacific cod by catcher vessels (CVs) greater than or equal to 50 feet (ft; 15.2 meters (m)) length overall using hook-and-line (HAL) gear in the Central Regulatory Area of the Gulf of Alaska (CGOA). This action is necessary to prevent the underharvest of, and to achieve the full use of, the 2026 total allowable catch (TAC) of Pacific cod allocated to CVs greater than or equal to 50 ft (15.2 m) length overall using HAL gear in the CGOA.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25944/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcher-vessels-greater-than-or",
+      "abstract": "NMFS is adjusting the 2027 total allowable catch (TAC) amounts for the Bering Sea (BS) pollock, Bering Sea and Aleutian Islands (BSAI) Atka mackerel, and BS Pacific cod fisheries. This action is necessary because NMFS has determined these TACs are incorrectly specified, as they are not informed by the most recent BS pollock, BSAI Atka mackerel, and BS Pacific cod assessments, and that adjustments to the TACs are necessary to prevent the harvest of incorrectly specified TACs. This action will ensure the BS pollock, BSAI Atka mackerel, and BS Pacific cod TACs are based on the best scientific information available concerning the stock status for pollock, Atka mackerel, and Pacific cod in the BSAI. This action is consistent with the goals and objectives of the Fishery Management Plan for Groundfish of the BSAI Management Area (FMP).",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26058/fisheries-of-the-exclusive-economic-zone-off-alaska-inseason-adjustment-to-the-2027-bering-sea-and",
       "agencies": [
         {
           "name": "Commerce Department",
@@ -416,12 +458,48 @@
       ]
     },
     {
-      "document_number": "2026-25943",
-      "publication_date": "2026-12-21",
-      "title": "Medical Devices; Hematology and Pathology Devices; Classification of the ADAMTS13 (A Disintegrin and Metalloprotease With Thrombospondin Type 1 Motif, Member 13) Activity Test System",
+      "document_number": "2026-26057",
+      "publication_date": "2026-12-22",
+      "title": "Magnuson-Stevens Act Provisions; Fisheries Off West Coast States; Pacific Coast Groundfish Fishery; Pacific Coast Groundfish Fishery Management Plan; Amendment 38; 2027-28 Biennial Specifications and Management Measures; Correction",
       "type": "Rule",
-      "abstract": "The Food and Drug Administration (FDA) is classifying the ADAMTS13 (A Disintegrin And Metalloprotease with Thrombospondin type 1 motif, member 13) activity test system into class II (special controls). The special controls that apply to the device type are identified in this order and will be part of the codified language for classification of the ADAMTS13 activity test system. We are taking this action because we have determined that classifying the device into class II will provide a reasonable assurance of the safety and effectiveness of the device. We believe this action will also enhance patients' access to beneficial innovative devices, in part by reducing regulatory burdens.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25943/medical-devices-hematology-and-pathology-devices-classification-of-the-adamts13-a-disintegrin-and",
+      "abstract": "NMFS corrects the final rule to implement the 2027-28 harvest specifications and management measures for groundfish caught in the U.S. exclusive economic zone seaward of Washington, Oregon, and California, published on November 30, 2026. This correction is necessary to accurately implement the 2027-28 harvest specifications and management measures consistent with NMFS' original intent in the final rule. This correction revises regulations to remove the prohibition on retaining California quillback rockfish, cowcod, and yelloweye rockfish in the limited entry non-trawl and open access groundfish sectors.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26057/magnuson-stevens-act-provisions-fisheries-off-west-coast-states-pacific-coast-groundfish-fishery",
+      "agencies": [
+        {
+          "name": "Commerce Department",
+          "slug": "commerce-department"
+        },
+        {
+          "name": "National Oceanic and Atmospheric Administration",
+          "slug": "national-oceanic-and-atmospheric-administration"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26056",
+      "publication_date": "2026-12-22",
+      "title": "Takes of Marine Mammals Incidental to Specified Activities; Taking Marine Mammals Incidental to Sea Ice Road and Trail Construction, Use, and Maintenance Activities Along the Beaufort Sea Coast in Alaska",
+      "type": "Rule",
+      "abstract": "NMFS, upon request from Hilcorp Alaska, LLC (Hilcorp), issues this final rule pursuant to the Marine Mammal Protection Act (MMPA) to govern the taking of marine mammals incidental to Sea Ice Road and Trail Construction, Use, and Maintenance Activities along the Beaufort Sea Coast in Alaska over the course of 5 years (2026-2031) and an associated letter of authorization (LOA). Together, the final rule and LOA allow for the incidental take of marine mammals during the described specified activities and timeframes, prescribe the permissible methods of taking and other means of effecting the least practicable adverse impact on marine mammal species and their habitat, and establish requirements pertaining to the monitoring and reporting of such taking.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26056/takes-of-marine-mammals-incidental-to-specified-activities-taking-marine-mammals-incidental-to-sea",
+      "agencies": [
+        {
+          "name": "Commerce Department",
+          "slug": "commerce-department"
+        },
+        {
+          "name": "National Oceanic and Atmospheric Administration",
+          "slug": "national-oceanic-and-atmospheric-administration"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26055",
+      "publication_date": "2026-12-22",
+      "title": "Revocation of Food Standards for Milk and Cream, Cheeses and Related Cheese Products, and Frozen Desserts",
+      "type": "Rule",
+      "abstract": "The Food and Drug Administration (FDA or we) is revoking 12 standards for dairy products. FDA is taking this action because we have determined that these standards are no longer necessary to promote honesty and fair dealing in the interest of consumers. This action will remove obsolete rules and reduce unnecessary and redundant regulatory requirements.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26055/revocation-of-food-standards-for-milk-and-cream-cheeses-and-related-cheese-products-and-frozen",
       "agencies": [
         {
           "name": "Health and Human Services Department",
@@ -434,12 +512,66 @@
       ]
     },
     {
-      "document_number": "2026-25942",
-      "publication_date": "2026-12-21",
-      "title": "Calaveras County Water District; Notice of Intent To File License Application, Filing of Pre-Application Document, Approving Use of the Traditional Licensing Process",
+      "document_number": "2026-26054",
+      "publication_date": "2026-12-22",
+      "title": "Fisheries of the Gulf of America; Southeast Data, Assessment, and Review; Public Meeting",
+      "type": "Notice",
+      "abstract": "The Southeast Data Assessment and Review (SEDAR) 99 assessment process for Gulf migratory king mackerel will consist of a series of data and assessment webinars. See SUPPLEMENTARY INFORMATION.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26054/fisheries-of-the-gulf-of-america-southeast-data-assessment-and-review-public-meeting",
+      "agencies": [
+        {
+          "name": "Commerce Department",
+          "slug": "commerce-department"
+        },
+        {
+          "name": "National Oceanic and Atmospheric Administration",
+          "slug": "national-oceanic-and-atmospheric-administration"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26053",
+      "publication_date": "2026-12-22",
+      "title": "Reef Fish Fishery in the Gulf of America; 2027 Recreational Private Angling Component Closure for Red Snapper in Federal Waters Off Texas",
+      "type": "Rule",
+      "abstract": "NMFS announces a recreational closure for the red snapper private angling component during part of the 2027 fishing season. The closure applies to red snapper in Federal waters off Texas in the Gulf of America (Gulf). The closure for the recreational private angling component is effective from January 1 through May 27, 2027. The first day that the recreational private angling component may fish for, harvest, or possess red snapper in Gulf Federal waters off Texas will be May 28, 2027. This closure is necessary to prevent recreational harvest from exceeding the red snapper annual catch limit (ACL) in the Texas regional management area and to prevent overfishing of red snapper.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26053/reef-fish-fishery-in-the-gulf-of-america-2027-recreational-private-angling-component-closure-for-red",
+      "agencies": [
+        {
+          "name": "Commerce Department",
+          "slug": "commerce-department"
+        },
+        {
+          "name": "National Oceanic and Atmospheric Administration",
+          "slug": "national-oceanic-and-atmospheric-administration"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26052",
+      "publication_date": "2026-12-22",
+      "title": "Fisheries of the Caribbean; Southeast Data, Assessment, and Review; Public Meeting",
+      "type": "Notice",
+      "abstract": "The Southeast Data Assessment and Review (SEDAR) 103 assessment process of Caribbean Alternate Assessment Methods will consist of a Development Workshop, a series of Assessment Webinars, and a Review Workshop. See SUPPLEMENTARY INFORMATION.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26052/fisheries-of-the-caribbean-southeast-data-assessment-and-review-public-meeting",
+      "agencies": [
+        {
+          "name": "Commerce Department",
+          "slug": "commerce-department"
+        },
+        {
+          "name": "National Oceanic and Atmospheric Administration",
+          "slug": "national-oceanic-and-atmospheric-administration"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26051",
+      "publication_date": "2026-12-22",
+      "title": "WBI Energy Transmission, Inc.; Notice of Application and Establishing Intervention Deadline",
       "type": "Notice",
       "abstract": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25942/calaveras-county-water-district-notice-of-intent-to-file-license-application-filing-of",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26051/wbi-energy-transmission-inc-notice-of-application-and-establishing-intervention-deadline",
       "agencies": [
         {
           "name": "Energy Department",
@@ -452,12 +584,12 @@
       ]
     },
     {
-      "document_number": "2026-25941",
-      "publication_date": "2026-12-21",
-      "title": "Saranac Hydro, LLC; Notice of Preliminary Permit Application Accepted for Filing and Soliciting Comments, Motions To Intervene, and Competing Applications",
+      "document_number": "2026-26050",
+      "publication_date": "2026-12-22",
+      "title": "Eastern Gas Transmission and Storage, Inc.; Notice of Scoping Period Requesting Comments on Environmental Issues for the Proposed Stratum Project",
       "type": "Notice",
       "abstract": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25941/saranac-hydro-llc-notice-of-preliminary-permit-application-accepted-for-filing-and-soliciting",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26050/eastern-gas-transmission-and-storage-inc-notice-of-scoping-period-requesting-comments-on",
       "agencies": [
         {
           "name": "Energy Department",
@@ -470,12 +602,12 @@
       ]
     },
     {
-      "document_number": "2026-25940",
-      "publication_date": "2026-12-21",
-      "title": "Cook Inlet LNG, LLC; Notice of Scoping Period Requesting Comments on Environmental Issues for the Planned Cook Inlet LNG Project",
+      "document_number": "2026-26049",
+      "publication_date": "2026-12-22",
+      "title": "Eastern Shore Natural Gas Company; Notice of Schedule for the Preparation of an Environmental Assessment for the Delmar Regional Enhancement Project",
       "type": "Notice",
       "abstract": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25940/cook-inlet-lng-llc-notice-of-scoping-period-requesting-comments-on-environmental-issues-for-the",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26049/eastern-shore-natural-gas-company-notice-of-schedule-for-the-preparation-of-an-environmental",
       "agencies": [
         {
           "name": "Energy Department",
@@ -488,12 +620,98 @@
       ]
     },
     {
-      "document_number": "2026-25939",
-      "publication_date": "2026-12-21",
+      "document_number": "2026-26048",
+      "publication_date": "2026-12-22",
+      "title": "Combined Notice of Filings",
+      "type": "Notice",
+      "abstract": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26048/combined-notice-of-filings",
+      "agencies": [
+        {
+          "name": "Energy Department",
+          "slug": "energy-department"
+        },
+        {
+          "name": "Federal Energy Regulatory Commission",
+          "slug": "federal-energy-regulatory-commission"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26047",
+      "publication_date": "2026-12-22",
+      "title": "Combined Notice of Filings #1",
+      "type": "Notice",
+      "abstract": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26047/combined-notice-of-filings-1",
+      "agencies": [
+        {
+          "name": "Energy Department",
+          "slug": "energy-department"
+        },
+        {
+          "name": "Federal Energy Regulatory Commission",
+          "slug": "federal-energy-regulatory-commission"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26046",
+      "publication_date": "2026-12-22",
+      "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Inseason Adjustment to the 2027 Gulf of Alaska Pollock and Pacific Cod Total Allowable Catch Amounts",
+      "type": "Rule",
+      "abstract": "NMFS is adjusting the 2027 total allowable catch (TAC) amounts for the Gulf of Alaska (GOA) pollock and Pacific cod fisheries. This action is necessary because NMFS has determined these TACs are incorrectly specified, as they are not informed by the most recent pollock and Pacific cod stock assessment, and that adjustments to TACs are necessary to prevent harvest of incorrectly specified TACs. This action will ensure the GOA pollock and Pacific cod TACs are based on the best scientific information available concerning the stock status for pollock and Pacific cod in the GOA. This action is consistent with the goals and objectives of the Fishery Management Plan for Groundfish of the Gulf of Alaska (FMP).",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26046/fisheries-of-the-exclusive-economic-zone-off-alaska-inseason-adjustment-to-the-2027-gulf-of-alaska",
+      "agencies": [
+        {
+          "name": "Commerce Department",
+          "slug": "commerce-department"
+        },
+        {
+          "name": "National Oceanic and Atmospheric Administration",
+          "slug": "national-oceanic-and-atmospheric-administration"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26045",
+      "publication_date": "2026-12-22",
+      "title": "Truth in Lending Act (Regulation Z) Adjustment to Asset-Size Exemption Threshold",
+      "type": "Rule",
+      "abstract": "The Consumer Financial Protection Bureau (Bureau) is amending the official commentary to its Regulation Z in order to make annual adjustments to the asset-size thresholds exempting certain creditors from the requirement to establish an escrow account for a higher-priced mortgage loan (HPML). The exemption threshold for creditors and their affiliates that regularly extended covered transactions secured by first liens is adjusted to $2.882 billion and the exemption threshold for certain insured depository institutions and insured credit unions with assets of $10 billion or less is adjusted to $12.921 billion.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26045/truth-in-lending-act-regulation-z-adjustment-to-asset-size-exemption-threshold",
+      "agencies": [
+        {
+          "name": "Consumer Financial Protection Bureau",
+          "slug": "consumer-financial-protection-bureau"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26043",
+      "publication_date": "2026-12-22",
+      "title": "Intent To Request Extension From OMB of One Current Public Collection of Information: REAL ID: Minimum Standards for Driver's Licenses and Identification Cards Acceptable by Federal Agencies for Official Purposes",
+      "type": "Notice",
+      "abstract": "The Transportation Security Administration (TSA) invites public comment on one currently approved Information Collection Request (ICR), Office of Management and Budget (OMB) control number 1652-0079, abstracted below that we will submit to OMB for an extension in compliance with the Paperwork Reduction Act (PRA). The ICR describes the nature of the information collection and its expected burden. The collection involves submission of documentation by 56 issuing jurisdictions (50 States, the District of Columbia and five Territories--collectively \"States\") to demonstrate adherence to standards for issuing driver's licenses and identification cards.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26043/intent-to-request-extension-from-omb-of-one-current-public-collection-of-information-real-id-minimum",
+      "agencies": [
+        {
+          "name": "Homeland Security Department",
+          "slug": "homeland-security-department"
+        },
+        {
+          "name": "Transportation Security Administration",
+          "slug": "transportation-security-administration"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26042",
+      "publication_date": "2026-12-22",
       "title": "Formations of, Acquisitions by, and Mergers of Bank Holding Companies",
       "type": "Notice",
       "abstract": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25939/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26042/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies",
       "agencies": [
         {
           "name": "Federal Reserve System",
@@ -502,12 +720,12 @@
       ]
     },
     {
-      "document_number": "2026-25938",
-      "publication_date": "2026-12-21",
+      "document_number": "2026-26041",
+      "publication_date": "2026-12-22",
       "title": "Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company",
       "type": "Notice",
       "abstract": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25938/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26041/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company",
       "agencies": [
         {
           "name": "Federal Reserve System",
@@ -516,30 +734,26 @@
       ]
     },
     {
-      "document_number": "2026-25937",
-      "publication_date": "2026-12-21",
-      "title": "National Organic Program: 2027 Sunset Review and Substance Renewals-National List of Allowed and Prohibited Substances",
-      "type": "Rule",
-      "abstract": "This document announces the renewal of 50 substances listed on the National List of Allowed and Prohibited Substances within the U.S. Department of Agriculture's organic regulations. This document reflects the outcome of the 2027 sunset review process and addresses recommendations submitted to the Secretary of Agriculture, through the Agricultural Marketing Service's National Organic Program, by the National Organic Standards Board.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25937/national-organic-program-2027-sunset-review-and-substance-renewals-national-list-of-allowed-and",
+      "document_number": "2026-26040",
+      "publication_date": "2026-12-22",
+      "title": "Meeting of the Religious Liberty Commission",
+      "type": "Notice",
+      "abstract": "The DOJ is publishing this notice to announce the ninth Federal advisory committee meeting of the Religious Liberty Commission (Commission).",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26040/meeting-of-the-religious-liberty-commission",
       "agencies": [
         {
-          "name": "Agriculture Department",
-          "slug": "agriculture-department"
-        },
-        {
-          "name": "Agricultural Marketing Service",
-          "slug": "agricultural-marketing-service"
+          "name": "Justice Department",
+          "slug": "justice-department"
         }
       ]
     },
     {
-      "document_number": "2026-25936",
-      "publication_date": "2026-12-21",
-      "title": "Recommendations To Reduce the Risk of Transmission of Mycobacterium tuberculosis (Mtb) by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Guidance for Industry; Availability",
+      "document_number": "2026-26039",
+      "publication_date": "2026-12-22",
+      "title": "Radiological Devices Panel of the Medical Devices Advisory Committee; Notice of Meeting; Establishment of a Public Docket; Request for Comments-WRClear Device Sponsored By Whiterabbit.ai",
       "type": "Notice",
-      "abstract": "The Food and Drug Administration (FDA, Agency, or we) is announcing the availability of a final guidance titled \"Recommendations To Reduce the Risk of Transmission of Mycobacterium tuberculosis (Mtb) by Human Cells, Tissues, and Cellular and Tissue- Based Products (HCT/Ps).\" FDA is issuing this guidance to assist establishments that make donor eligibility determinations for donors of human cells, tissues, and cellular and tissue-based products, with recommendations for screening donors for evidence of, and risk factors for, infection with Mycobacterium tuberculosis, the organism that causes tuberculosis. The guidance identifies Mtb as a relevant communicable disease agent or disease (RCDAD) and supplements the recommendations contained in other donor eligibility guidance documents for donors of HCT/Ps. This guidance is being issued to address the need for recommendations to reduce the risk of transmission of Mtb by HCT/ Ps. The guidance announced in this notice finalizes the draft guidance of the same title dated May 5, 2025.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25936/recommendations-to-reduce-the-risk-of-transmission-of-mycobacterium-tuberculosis-mtb-by-human-cells",
+      "abstract": "The Food and Drug Administration (FDA) announces a forthcoming public advisory committee meeting of the Radiological Devices Panel of the Medical Devices Advisory Committee (the Committee). The general function of the Committee is to provide advice and recommendations to FDA on the safety and effectiveness of marketed and investigational devices and make recommendations for their regulation. The meeting will be open to the public. FDA is establishing a docket for public comment.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26039/radiological-devices-panel-of-the-medical-devices-advisory-committee-notice-of-meeting-establishment",
       "agencies": [
         {
           "name": "Health and Human Services Department",
@@ -552,12 +766,12 @@
       ]
     },
     {
-      "document_number": "2026-25935",
-      "publication_date": "2026-12-21",
-      "title": "Recommendations To Reduce the Risk of Transmission of Disease Agents Associated With Sepsis by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps); Guidance for Industry; Availability",
+      "document_number": "2026-26038",
+      "publication_date": "2026-12-22",
+      "title": "Advancing Consumer Choice Through Early, Efficient Sponsor Support Pilot Meeting Program; Pilot Program Announcement",
       "type": "Notice",
-      "abstract": "The Food and Drug Administration (FDA, the Agency, or we) is announcing the availability of a final guidance titled \"Recommendations To Reduce the Risk of Transmission of Disease Agents Associated with Sepsis by Human Cells, Tissues, and Cellular and Tissue-Based Products (HCT/Ps).\" FDA is issuing this guidance to provide establishments making donor eligibility determinations with recommendations to reduce the risk of transmission of disease agents associated with sepsis by HCT/Ps. The guidance announced in this notice finalizes the draft guidance of the same title dated May 5, 2025.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25935/recommendations-to-reduce-the-risk-of-transmission-of-disease-agents-associated-with-sepsis-by-human",
+      "abstract": "The Food and Drug Administration (FDA, Agency, or we) is announcing the Advancing Consumer Choice Through Early, Efficient Sponsor Support Pilot Meeting Program (ACCESS Pilot Program). The ACCESS Pilot Program is intended to provide a structured opportunity for comprehensive discussions between sponsors and FDA's Center for Drug Evaluation and Research (CDER) early in a nonprescription drug product development program for which consumer studies may be necessary to demonstrate that consumers can self-select and use the drug product safely and effectively without the supervision of a licensed healthcare practitioner. This ACCESS Pilot Program would augment the currently available formal meetings between FDA and sponsors by providing comprehensive meetings with enhanced features early in the nonprescription drug product development program, before consumer studies are initiated. Sponsors selected for participation in the ACCESS Pilot Program may engage in up to three focused meetings with relevant FDA staff to discuss their nonprescription drug product development program for which consumer studies may be necessary. The ACCESS Pilot Program is planned to proceed from February 1, 2027, through April 16, 2029. Sponsors may submit ACCESS Pilot Program proposals beginning February 1, 2027, through February 1, 2028.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26038/advancing-consumer-choice-through-early-efficient-sponsor-support-pilot-meeting-program-pilot",
       "agencies": [
         {
           "name": "Health and Human Services Department",
@@ -570,40 +784,44 @@
       ]
     },
     {
-      "document_number": "2026-25934",
-      "publication_date": "2026-12-21",
-      "title": "Certain Mammography Systems With Focal Spot Compensation Technology and Components Thereof, Including X-Ray Tubes; Notice of Institution of Investigation",
-      "type": "Notice",
-      "abstract": "Notice is hereby given that a complaint was filed with the U.S. International Trade Commission on November 16, 2026, under section 337 of the Tariff Act of 1930, as amended, on behalf of Hologic, Inc. of Marlborough, Massachusetts. A supplement was filed on November 19, 2026. The complaint, as supplemented, alleges violations of section 337 based upon the importation into the United States, the sale for importation, and the sale within the United States after importation of certain mammography systems with focal spot compensation technology and components thereof, including x-ray tubes by reason of infringement of certain claims of U.S. Patent No. 8,457,282 (\"the '282 patent\"), U.S. Patent No. 8,515,005 (\"the '005 patent\"), U.S. Patent No. 8,767,911 (\"the '911 patent\"), U.S. Patent No. 9,502,148 (\"the '148 patent\"), and U.S. Patent No. 9,895,115 (\"the '115 patent\"). The complaint further alleges that an industry in the United States exists as required by the applicable Federal Statute. The complainant requests that the Commission institute an investigation and, after the investigation, issue a limited exclusion order and cease and desist orders.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25934/certain-mammography-systems-with-focal-spot-compensation-technology-and-components-thereof-including",
+      "document_number": "2026-26037",
+      "publication_date": "2026-12-22",
+      "title": "Updating Docket Clerk Address and Other Miscellaneous Revisions",
+      "type": "Proposed Rule",
+      "abstract": "FRA proposes to revise sections throughout its regulations to update the address of the DOT Docket Clerk, make non-substantive, conforming edits in sections to reference correctly \"Class I\" and \"Class IA\" brake tests and ensure regulatory uniformity, and make other miscellaneous revisions.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26037/updating-docket-clerk-address-and-other-miscellaneous-revisions",
       "agencies": [
         {
-          "name": "International Trade Commission",
-          "slug": "international-trade-commission"
+          "name": "Transportation Department",
+          "slug": "transportation-department"
+        },
+        {
+          "name": "Federal Railroad Administration",
+          "slug": "federal-railroad-administration"
         }
       ]
     },
     {
-      "document_number": "2026-25933",
-      "publication_date": "2026-12-21",
-      "title": "Notice of Receipt of Amended Complaint; Solicitation of Comments Relating to the Public Interest",
+      "document_number": "2026-26036",
+      "publication_date": "2026-12-22",
+      "title": "Informative Bayesian Methods in Pediatric Clinical Trials; Draft Guidance for Industry; Availability",
       "type": "Notice",
-      "abstract": "Notice is hereby given that the U.S. International Trade Commission has received an amended complaint entitled Certain Shrimp and Products Containing Same, DN 3945; the Commission is soliciting comments on any public interest issues raised by the amended complaint or complainant's filing pursuant to the Commission's Rules of Practice and Procedure.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25933/notice-of-receipt-of-amended-complaint-solicitation-of-comments-relating-to-the-public-interest",
+      "abstract": "The Food and Drug Administration (FDA, Agency, or we) is announcing the availability of a draft guidance for industry entitled \"Informative Bayesian Methods in Pediatric Clinical Trials.\" The draft guidance provides FDA's recommendations on use of informative Bayesian methods in pediatric drug development when pediatric extrapolation is appropriate. This draft guidance provides recommendations and considerations to aid drug developers and regulators in applying pediatric extrapolation in an organized, structured way. The draft guidance is intended to complement International Council for Harmonization of Technical Requirements for Pharmaceuticals for Human Use guidance for industry E11A Pediatric Extrapolation (December 2024) to provide a comprehensive framework for implementing pediatric extrapolation to advance pediatric drug development.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26036/informative-bayesian-methods-in-pediatric-clinical-trials-draft-guidance-for-industry-availability",
       "agencies": [
         {
-          "name": "International Trade Commission",
-          "slug": "international-trade-commission"
+          "name": "Food and Drug Administration",
+          "slug": "food-and-drug-administration"
         }
       ]
     },
     {
-      "document_number": "2026-25932",
-      "publication_date": "2026-12-21",
-      "title": "Rhodes Pharmaceuticals LLC, et al.; Withdrawal of Approval of 23 Abbreviated New Drug Applications",
+      "document_number": "2026-26035",
+      "publication_date": "2026-12-22",
+      "title": "Evaluating Test Methods in Over-the-Counter (OTC) Monographs for OTC Monograph Drugs; Request for Information",
       "type": "Notice",
-      "abstract": "The Food and Drug Administration (FDA or Agency) is withdrawing approval of 23 abbreviated new drug applications (ANDAs) from multiple applicants. The applicants notified the Agency in writing that the drug products were no longer marketed and requested that the approval of the applications be withdrawn.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25932/rhodes-pharmaceuticals-llc-et-al-withdrawal-of-approval-of-23-abbreviated-new-drug-applications",
+      "abstract": "The Food and Drug Administration (FDA, Agency, or we) is announcing a request for information from the public to solicit feedback on test methods in certain over-the-counter (OTC) monographs for OTC monograph drugs to help inform FDA's consideration of possible updates to these test methods. Toward that end, FDA intends to use the information submitted in response to this notice to inform a future crowdsourcing to further refine the input on test methods in existing OTC monographs.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26035/evaluating-test-methods-in-over-the-counter-otc-monographs-for-otc-monograph-drugs-request-for",
       "agencies": [
         {
           "name": "Health and Human Services Department",
@@ -612,236 +830,6 @@
         {
           "name": "Food and Drug Administration",
           "slug": "food-and-drug-administration"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25931",
-      "publication_date": "2026-12-21",
-      "title": "International Competitive Services: Discontinuation of Airmail M-bags and Changes to International Priority Airmail Service",
-      "type": "Rule",
-      "abstract": "The Postal Service will revise Mailing Standards of the United States Postal Service, International Mail Manual (IMM[supreg]), and Notice 123, Price List, to terminate Airmail M-bag service as established by the Governors of the United States Postal Service. The Postal Service is also modifying the mailer preparation requirements for International Priority Airmail[supreg] (IPA[supreg]) service and relocating the mailing standards into a new section of the IMM.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25931/international-competitive-services-discontinuation-of-airmail-m-bags-and-changes-to-international",
-      "agencies": [
-        {
-          "name": "Postal Service",
-          "slug": "postal-service"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25930",
-      "publication_date": "2026-12-21",
-      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Focus Groups and Interviews as Used by the Food and Drug Administration",
-      "type": "Notice",
-      "abstract": "The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25930/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-      "agencies": [
-        {
-          "name": "Health and Human Services Department",
-          "slug": "health-and-human-services-department"
-        },
-        {
-          "name": "Food and Drug Administration",
-          "slug": "food-and-drug-administration"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25929",
-      "publication_date": "2026-12-21",
-      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Registration of Human Drug Compounding Outsourcing Facilities Under the Federal Food, Drug, and Cosmetic Act and Associated Fees",
-      "type": "Notice",
-      "abstract": "The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25929/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-      "agencies": [
-        {
-          "name": "Health and Human Services Department",
-          "slug": "health-and-human-services-department"
-        },
-        {
-          "name": "Food and Drug Administration",
-          "slug": "food-and-drug-administration"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25928",
-      "publication_date": "2026-12-21",
-      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Time and Extent Applications for Nonprescription Drug Products",
-      "type": "Notice",
-      "abstract": "The Food and Drug Administration (FDA or Agency) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25928/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-      "agencies": [
-        {
-          "name": "Health and Human Services Department",
-          "slug": "health-and-human-services-department"
-        },
-        {
-          "name": "Food and Drug Administration",
-          "slug": "food-and-drug-administration"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25925",
-      "publication_date": "2026-12-21",
-      "title": "South Atlantic Fishery Management Council (Council)-Public Meetings",
-      "type": "Notice",
-      "abstract": "The South Atlantic Fishery Management Council will host a meeting of the Law Enforcement Advisory Panel on January 20 and 21, 2027.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25925/south-atlantic-fishery-management-council-council-public-meetings",
-      "agencies": [
-        {
-          "name": "Commerce Department",
-          "slug": "commerce-department"
-        },
-        {
-          "name": "National Oceanic and Atmospheric Administration",
-          "slug": "national-oceanic-and-atmospheric-administration"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25924",
-      "publication_date": "2026-12-21",
-      "title": "Agency Information Collection Activities; Submission for Office of Management and Budget Review; Comment Request; Protection of Human Subjects and Institutional Review Boards",
-      "type": "Notice",
-      "abstract": "The Food and Drug Administration (FDA) is announcing that a proposed collection of information has been submitted to the Office of Management and Budget (OMB) for review and clearance under the Paperwork Reduction Act of 1995.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25924/agency-information-collection-activities-submission-for-office-of-management-and-budget-review",
-      "agencies": [
-        {
-          "name": "Health and Human Services Department",
-          "slug": "health-and-human-services-department"
-        },
-        {
-          "name": "Food and Drug Administration",
-          "slug": "food-and-drug-administration"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25923",
-      "publication_date": "2026-12-21",
-      "title": "Determination That ADLARITY (Donepezil Hydrochloride) Transdermal System, 5 Milligrams/Day and 10 Milligrams/Day, Were Not Withdrawn From Sale for Reasons of Safety or Effectiveness",
-      "type": "Notice",
-      "abstract": "The Food and Drug Administration (FDA, Agency, or we) has determined that ADLARITY (donepezil hydrochloride (HCl)) transdermal system, 5 milligrams (mg)/day and 10 mg/day, were not withdrawn from sale for reasons of safety or effectiveness. This determination will allow FDA to approve abbreviated new drug applications (ANDAs) for donepezil HCl, transdermal system, 5 mg/day and 10 mg/day, if all other legal and regulatory requirements are met.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25923/determination-that-adlarity-donepezil-hydrochloride-transdermal-system-5-milligramsday-and-10",
-      "agencies": [
-        {
-          "name": "Health and Human Services Department",
-          "slug": "health-and-human-services-department"
-        },
-        {
-          "name": "Food and Drug Administration",
-          "slug": "food-and-drug-administration"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25922",
-      "publication_date": "2026-12-21",
-      "title": "Notice of Intent To Prepare Resource Management Plans in Southern Utah and an Associated Environmental Impact Statement",
-      "type": "Notice",
-      "abstract": "In compliance with the National Environmental Policy Act (NEPA) of 1969, as amended, and the Federal Land Policy and Management Act (FLPMA) of 1976, as amended, the Bureau of Land Management (BLM) Utah State Director intends to develop two Resource Management Plans (RMPs) supported by a single Environmental Impact Statement (EIS) for public lands in southern Utah. One RMP will provide management direction for the BLM-administered portions of Bears Ears National Monument (BENM) and the BLM-administered public lands excluded from BENM by Proclamation 11043 (i.e., the San Juan Planning Area (SJPA)). The other RMP will provide management direction for the Grand Staircase-Escalante National Monument (GSENM) and the public lands excluded from GSENM by Proclamation 11044 (i.e., the Kanab-Escalante Planning Area (KEPA)). This notice announces the beginning of the scoping period to solicit public comments and identify issues, provides the planning criteria for public review, and solicits nominations for areas of critical environmental concern (ACECs). The RMPs would replace the current BENM and GSENM RMPs, which were approved in January 2025.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25922/notice-of-intent-to-prepare-resource-management-plans-in-southern-utah-and-an-associated",
-      "agencies": [
-        {
-          "name": "Interior Department",
-          "slug": "interior-department"
-        },
-        {
-          "name": "Land Management Bureau",
-          "slug": "land-management-bureau"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25921",
-      "publication_date": "2026-12-21",
-      "title": "Fisheries of the South Atlantic; Southeast Data, Assessment, and Review; Public Meeting",
-      "type": "Notice",
-      "abstract": "The Southeast Data Assessment and Review (SEDAR) 90 assessment process of South Atlantic Red Snapper will consist of a Data Workshop, a series of Assessment Webinars, and a Review Workshop. See SUPPLEMENTARY INFORMATION.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25921/fisheries-of-the-south-atlantic-southeast-data-assessment-and-review-public-meeting",
-      "agencies": [
-        {
-          "name": "Commerce Department",
-          "slug": "commerce-department"
-        },
-        {
-          "name": "National Oceanic and Atmospheric Administration",
-          "slug": "national-oceanic-and-atmospheric-administration"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25920",
-      "publication_date": "2026-12-21",
-      "title": "Brass Rod From Brazil: Final Results of Antidumping Duty Administrative Review; 2023-2025",
-      "type": "Notice",
-      "abstract": "The U.S. Department of Commerce (Commerce) determines that a producer and exporter subject to this administrative review made sales of subject merchandise at less than normal value (NV) during the period of review (POR), December 1, 2023, through May 31, 2025.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25920/brass-rod-from-brazil-final-results-of-antidumping-duty-administrative-review-2023-2025",
-      "agencies": [
-        {
-          "name": "Commerce Department",
-          "slug": "commerce-department"
-        },
-        {
-          "name": "International Trade Administration",
-          "slug": "international-trade-administration"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25919",
-      "publication_date": "2026-12-21",
-      "title": "Citric Acid and Certain Citrate Salts From Belgium: Final Results of Antidumping Duty Administrative Review; 2024-2025",
-      "type": "Notice",
-      "abstract": "The U.S. Department of Commerce (Commerce) determines that Citribel nv. (Citribel) did not make sales of subject merchandise at prices below normal value during the July 1, 2024, through June 30, 2025, period of review (POR).",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25919/citric-acid-and-certain-citrate-salts-from-belgium-final-results-of-antidumping-duty-administrative",
-      "agencies": [
-        {
-          "name": "Commerce Department",
-          "slug": "commerce-department"
-        },
-        {
-          "name": "International Trade Administration",
-          "slug": "international-trade-administration"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25918",
-      "publication_date": "2026-12-21",
-      "title": "Certain Activated Carbon From the People's Republic of China: Final Results of Antidumping Duty Administrative Review; 2024-2025",
-      "type": "Notice",
-      "abstract": "The U.S. Department of Commerce (Commerce) determines that Datong Juqiang Activated Carbon Co., Ltd. (DJAC) and Ningxia Huahui Environmental Technology Co., Ltd. (Ningxia Huahui), exporters of certain activated carbon (activated carbon) from the People's Republic of China (China), sold subject merchandise in the United States at less than normal value during the period of review (POR), April 1, 2024, through March 31, 2025. Additionally, we find that 13 companies are eligible for a separate rate.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25918/certain-activated-carbon-from-the-peoples-republic-of-china-final-results-of-antidumping-duty",
-      "agencies": [
-        {
-          "name": "Commerce Department",
-          "slug": "commerce-department"
-        },
-        {
-          "name": "International Trade Administration",
-          "slug": "international-trade-administration"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-25917",
-      "publication_date": "2026-12-21",
-      "title": "Perfluoroalkoxy Alkane From India: Postponement of Preliminary Determination in the Less-Than-Fair-Value Investigation",
-      "type": "Notice",
-      "abstract": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/12/21/2026-25917/perfluoroalkoxy-alkane-from-india-postponement-of-preliminary-determination-in-the",
-      "agencies": [
-        {
-          "name": "Commerce Department",
-          "slug": "commerce-department"
-        },
-        {
-          "name": "International Trade Administration",
-          "slug": "international-trade-administration"
         }
       ]
     }
