@@ -2,108 +2,180 @@
   "source": "https://www.federalregister.gov/api/v1/documents.json?per_page=50&order=newest",
   "documents": [
     {
-      "document_number": "2026-26582",
-      "publication_date": "2026-12-30",
-      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Multiple Internal Revenue Service Information Collection Requests",
-      "type": "Notice",
-      "abstract": "The Department of the Treasury will submit the following information collection requests to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995, on or after the date of publication of this notice. The public is invited to submit comments on these requests.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26582/agency-information-collection-activities-submission-for-omb-review-comment-request-multiple-internal",
+      "document_number": "2026-26659",
+      "publication_date": "2026-12-31",
+      "title": "Fisheries of the Exclusive Economic Zone Off Alaska; Pacific Cod by Catcher/Processors Using Hook-and-Line Gear in the Western Regulatory Area of the Gulf of Alaska",
+      "type": "Rule",
+      "abstract": "NMFS is prohibiting directed fishing for Pacific cod by catcher/processor vessels using hook-and-line gear in the Western Regulatory Area of the Gulf of Alaska (GOA). This action is necessary to prevent exceeding the 2026 total allowable catch (TAC) of Pacific cod allocated to catcher/processor vessels using hook-and-line gear in the Western Regulatory Area of the GOA.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26659/fisheries-of-the-exclusive-economic-zone-off-alaska-pacific-cod-by-catcherprocessors-using",
       "agencies": [
         {
-          "name": "Treasury Department",
-          "slug": "treasury-department"
+          "name": "Commerce Department",
+          "slug": "commerce-department"
+        },
+        {
+          "name": "National Oceanic and Atmospheric Administration",
+          "slug": "national-oceanic-and-atmospheric-administration"
         }
       ]
     },
     {
-      "document_number": "2026-26581",
-      "publication_date": "2026-12-30",
-      "title": "General Applicability Public Interest Waiver to Indian Tribes Final Determination Extension of Manufactured Products Waiver",
+      "document_number": "2026-26658",
+      "publication_date": "2026-12-31",
+      "title": "Strontium Chromate From France: Preliminary Results of Antidumping Duty Administrative Review; 2024-2025",
       "type": "Notice",
-      "abstract": "The Department of the Interior (DOI); Department of Agriculture (USDA); Department of Education (ED); Department of Energy (DOE); Department of Housing and Urban Development (HUD); Environmental Protection Agency (EPA); Federal Emergency Management Agency (FEMA); and Department of Commerce (DOC); (hereafter \"the Agencies\"). The Agencies are issuing a ninety (90) day extension of the manufactured products element of the general applicability joint public interest waiver to Indian Tribes (issued on January 10, 2025).",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26581/general-applicability-public-interest-waiver-to-indian-tribes-final-determination-extension-of",
+      "abstract": "The U.S. Department of Commerce (Commerce) preliminarily determines that Soci[eacute]t[eacute] Nouvelle des Couleurs Zinciques (SNCZ) did not make sales of strontium chromate from France in the United States at less than normal value (NV) during the period of review (POR), November 1, 2024, through October 31, 2025. Interested parties are invited to comment on these preliminary results of review.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26658/strontium-chromate-from-france-preliminary-results-of-antidumping-duty-administrative-review",
+      "agencies": [
+        {
+          "name": "Commerce Department",
+          "slug": "commerce-department"
+        },
+        {
+          "name": "International Trade Administration",
+          "slug": "international-trade-administration"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26657",
+      "publication_date": "2026-12-31",
+      "title": "Community Reinvestment Act Regulations Asset-Size Thresholds",
+      "type": "Notice",
+      "abstract": "Under their Community Reinvestment Act (CRA) regulations, the Board and the FDIC (collectively, the Agencies) annually adjust the asset-size thresholds used to define \"small bank\" and \"intermediate small bank.\" As required by their CRA regulations, the adjustment to the threshold amounts is based on the annual percentage change in the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI- W). Applying this annual inflation adjustment methodology, the Agencies are announcing that, from January 1, 2027, through December 31, 2027, \"small bank\" will mean a bank that, as of December 31 of either of the prior two calendar years, had assets of less than $1.707 billion; and \"intermediate small bank\" will mean a small bank with assets of at least $426 million as of December 31 of both of the prior two calendar years and less than $1.707 billion as of December 31 of either of the prior two calendar years.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26657/community-reinvestment-act-regulations-asset-size-thresholds",
+      "agencies": [
+        {
+          "name": "Federal Reserve System",
+          "slug": "federal-reserve-system"
+        },
+        {
+          "name": "Federal Deposit Insurance Corporation",
+          "slug": "federal-deposit-insurance-corporation"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26656",
+      "publication_date": "2026-12-31",
+      "title": "Updating and Streamlining the Regulations Governing the Award of Attorneys' Fees and Other Expenses for Administrative Proceedings Under the Equal Access to Justice Act",
+      "type": "Rule",
+      "abstract": "By this rule, the Department updates its regulations governing the award of attorneys' fees and other expenses under the Equal Access to Justice Act to better reflect and align with underlying statutory text, removes regulatory language that is outdated, redundant, and/or otherwise unwarranted, streamlines certain regulatory sections, and makes other housekeeping changes. This action promotes fidelity to statutory text and regulatory accuracy and simplicity, thereby reducing the risk of inconsistency, inefficiency, and confusion without significantly altering any statutory requirement, restriction, or entitlement in connection with the award of attorneys' fees.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26656/updating-and-streamlining-the-regulations-governing-the-award-of-attorneys-fees-and-other-expenses",
+      "agencies": [
+        {
+          "name": "Commerce Department",
+          "slug": "commerce-department"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26655",
+      "publication_date": "2026-12-31",
+      "title": "Agency Information Collection Activities; National Cooperative Geologic Mapping Program (EDMAP and STATEMAP)",
+      "type": "Notice",
+      "abstract": "In accordance with the Paperwork Reduction Act of 1995 (PRA), the U.S. Geological Survey (USGS) is proposing to renew an information collection.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26655/agency-information-collection-activities-national-cooperative-geologic-mapping-program-edmap-and",
       "agencies": [
         {
           "name": "Interior Department",
           "slug": "interior-department"
         },
         {
-          "name": null,
-          "slug": null
+          "name": "Geological Survey",
+          "slug": "geological-survey"
         }
       ]
     },
     {
-      "document_number": "2026-26580",
-      "publication_date": "2026-12-30",
-      "title": "Agency Information Collection Activities: Proposed Collection, Comment Request; FEMA Preparedness Grants: Tribal Homeland Security Grant Program (THSGP)",
+      "document_number": "2026-26654",
+      "publication_date": "2026-12-31",
+      "title": "National Volcano Early Warning System Advisory Committee; Request for Nominations",
       "type": "Notice",
-      "abstract": "The Federal Emergency Management Agency (FEMA), as part of its continuing effort to reduce paperwork and respondent burden, invites the general public to take this opportunity to comment on an extension of a currently approved information collection. In accordance with the requirements of the Paperwork Reduction Act of 1995, this notice seeks comments concerning the Tribal Homeland Security Grant Program (THSGP) investment justification, which allows Indian Tribes to apply for Federal funding to support efforts to achieve target capabilities related to preventing, preparing for, protecting against, or responding to acts of terrorism.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26580/agency-information-collection-activities-proposed-collection-comment-request-fema-preparedness",
+      "abstract": "The Department of the Interior (DOI) is seeking nominations to serve on the National Volcano Early Warning and Monitoring System Advisory Committee (NVEWSAC). The NVEWSAC will assist the Secretary in implementing the National Volcano Early Warning and Monitoring System (NVEWS) and provide an annual report to the Secretary that describes its activities and related scientific research.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26654/national-volcano-early-warning-system-advisory-committee-request-for-nominations",
       "agencies": [
         {
-          "name": "Homeland Security Department",
-          "slug": "homeland-security-department"
+          "name": "Interior Department",
+          "slug": "interior-department"
         },
         {
-          "name": "Federal Emergency Management Agency",
-          "slug": "federal-emergency-management-agency"
+          "name": "Geological Survey",
+          "slug": "geological-survey"
         }
       ]
     },
     {
-      "document_number": "2026-26579",
-      "publication_date": "2026-12-30",
-      "title": "Advisory Committee on Private International Law",
+      "document_number": "2026-26653",
+      "publication_date": "2026-12-31",
+      "title": "Granting of Requests for Early Termination of the Waiting Period Under the Premerger Notification Rules",
       "type": "Notice",
       "abstract": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26579/advisory-committee-on-private-international-law",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26653/granting-of-requests-for-early-termination-of-the-waiting-period-under-the-premerger-notification",
       "agencies": [
         {
-          "name": "State Department",
-          "slug": "state-department"
+          "name": "Federal Trade Commission",
+          "slug": "federal-trade-commission"
         }
       ]
     },
     {
-      "document_number": "2026-26578",
-      "publication_date": "2026-12-30",
-      "title": "Agency Information Collection Activities; Submission to the Office of Management and Budget for Review and Approval; Comment Request; Trends in International Mathematics and Science Study (TIMSS 2027) Main Study Amendment 1",
+      "document_number": "2026-26652",
+      "publication_date": "2026-12-31",
+      "title": "Notice of Intent To Prepare an Environmental Impact Statement for the Proposed Pink Mountain Limestone Quarry Project, Moapa Valley, Clark County, Nevada",
       "type": "Notice",
-      "abstract": "In accordance with the Paperwork Reduction Act (PRA) of 1995, the Department is proposing a revision of a currently approved information collection request (ICR).",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26578/agency-information-collection-activities-submission-to-the-office-of-management-and-budget-for",
+      "abstract": "In compliance with the National Environmental Policy Act of 1969, as amended (NEPA), the Federal Land Policy and Management Act of 1976, as amended (FLPMA), and the General Mining Law of 1872, the Bureau of Land Management (BLM), Las Vegas Field Office, intends to prepare an Environmental Impact Statement (EIS) to consider the effects of Bridgesource LLC's (BSL) proposed Plan of Operations (PoO), an associated utility right-of-way (ROW), and direct land sale for the Pink Mountain Limestone Quarry Project (Project) in Moapa Valley, Clark County, Nevada. With this notice, BLM is announcing the beginning of the scoping process to solicit public comments and identify issues.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26652/notice-of-intent-to-prepare-an-environmental-impact-statement-for-the-proposed-pink-mountain",
       "agencies": [
         {
-          "name": "Education Department",
-          "slug": "education-department"
+          "name": "Interior Department",
+          "slug": "interior-department"
+        },
+        {
+          "name": "Land Management Bureau",
+          "slug": "land-management-bureau"
         }
       ]
     },
     {
-      "document_number": "2026-26577",
-      "publication_date": "2026-12-30",
-      "title": "Pipeline Safety: Information Collection Activities",
+      "document_number": "2026-26651",
+      "publication_date": "2026-12-31",
+      "title": "Qualification of Drivers; Exemption Applications; Implantable Cardioverter Defibrillator (ICD)",
       "type": "Notice",
-      "abstract": "In June 2026, PHMSA proposed updates to its incident and accident report forms to ensure that the appropriate information is collected by taking a data-driven approach. In compliance with the Paperwork Reduction Act of 1995, PHMSA is forwarding the information collection requests described below to the Office of Management and Budget (OMB) for review and comment. PHMSA published a Federal Register notice with a 60-day comment period soliciting comment on these information collections on June 18, 2026.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26577/pipeline-safety-information-collection-activities",
+      "abstract": "FMCSA announces its decision to deny the applications of five individuals treated with an Implantable Cardioverter Defibrillator (ICD) who requested an exemption from the Federal Motor Carrier Safety Regulations (FMCSRs) prohibiting operation of a commercial motor vehicle (CMV) in interstate commerce by persons with a current clinical diagnosis of myocardial infarction, angina pectoris, coronary insufficiency, thrombosis, or any other cardiovascular disease of a variety known to be accompanied by syncope (transient loss of consciousness), dyspnea (shortness of breath), collapse, or congestive heart failure.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26651/qualification-of-drivers-exemption-applications-implantable-cardioverter-defibrillator-icd",
       "agencies": [
         {
           "name": "Transportation Department",
           "slug": "transportation-department"
         },
         {
-          "name": "Pipeline and Hazardous Materials Safety Administration",
-          "slug": "pipeline-and-hazardous-materials-safety-administration"
+          "name": "Federal Motor Carrier Safety Administration",
+          "slug": "federal-motor-carrier-safety-administration"
         }
       ]
     },
     {
-      "document_number": "2026-26576",
-      "publication_date": "2026-12-30",
-      "title": "Renewal of Advisory Committee for Nuclear Security (ACNS)",
+      "document_number": "2026-26650",
+      "publication_date": "2026-12-31",
+      "title": "Name of Information Collection: Evaluation Surveys for NASA STEM Gateway",
       "type": "Notice",
-      "abstract": "Pursuant to the Federal Advisory Committee Act and following consultation with the Committee Management Secretariat of the General Services Administration, notice is hereby given that the Advisory Committee for Nuclear Security will be renewed for a two-year period. The Committee will provide advice and recommendations to the Department of Energy's (DOE) Under Secretary for Nuclear Security and Administrator of the National Nuclear Security Administration (NNSA Administrator) on the stewardship, governance, and maintenance of the Nation's nuclear deterrent; nuclear security; nonproliferation; counterterrorism; counterproliferation; and any other activities and operations of the NNSA, as the Administrator may direct.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26576/renewal-of-advisory-committee-for-nuclear-security-acns",
+      "abstract": "NASA, as part of its continuing effort to reduce paperwork and respondent burden, invites the general public and other Federal agencies to take this opportunity to comment on proposed and/or continuing information collections, as required by the Paperwork Reduction Act (PRA) of 1995.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26650/name-of-information-collection-evaluation-surveys-for-nasa-stem-gateway",
+      "agencies": [
+        {
+          "name": "National Aeronautics and Space Administration",
+          "slug": "national-aeronautics-and-space-administration"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26649",
+      "publication_date": "2026-12-31",
+      "title": "Change in Control",
+      "type": "Notice",
+      "abstract": "The Hydrocarbons and Geothermal Energy Office (HGEO) of the Department of Energy (DOE) gives notice of receipt of a Statement of Change in Control (Statement) filed jointly on November 20, 2026, by the following entities: Cameron LNG, LLC; ECA Liquefaction, S. de R.L. de C.V.; Energ[iacute]a Costa Azul, S. de R.L. de C.V.; Port Arthur LNG, LLC; Port Arthur LNG Phase II, LLC; Sempra Gas & Power Marketing, LLC; Sempra LNG International, LLC; Sempra LNG Marketing, LLC; Termoelectrica de Mexicali, S. de R.L. de C.V.; and Vista Pacifico LNG, S.A.P.I. de C.V. (collectively, Authorization Holders) in the above- referenced dockets. The Statement describes a change in the Authorization Holders' upstream ownership. The Statement was filed under the Natural Gas Act, and in accordance with DOE's regulations and DOE's Procedures for Changes in Control Affecting Applications and Authorizations to Import or Export Natural Gas (CIC Procedures).",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26649/change-in-control",
       "agencies": [
         {
           "name": "Energy Department",
@@ -112,344 +184,26 @@
       ]
     },
     {
-      "document_number": "2026-26575",
-      "publication_date": "2026-12-30",
-      "title": "Trump Accounts Contribution Pilot Program",
-      "type": "Rule",
-      "abstract": "This document contains final regulations relating to the Trump accounts contribution pilot program under which the Trump accounts of eligible children can receive one-time $1,000 pilot program contributions upon election. The final regulations provide rules for the time and manner for making an election and guidance on the effect of a processed election. The final regulations affect eligible children and individuals who make elections with respect to those eligible children.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26575/trump-accounts-contribution-pilot-program",
-      "agencies": [
-        {
-          "name": "Treasury Department",
-          "slug": "treasury-department"
-        },
-        {
-          "name": "Internal Revenue Service",
-          "slug": "internal-revenue-service"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-26574",
-      "publication_date": "2026-12-30",
-      "title": "San Juan National Forest; Colorado; Weminuche Landscape Grazing Analysis; Withdrawal.",
+      "document_number": "2026-26648",
+      "publication_date": "2026-12-31",
+      "title": "Rio Grande LNG, LLC; Application for Blanket Authorization To Export Previously Imported Liquefied Natural Gas",
       "type": "Notice",
-      "abstract": "The Forest Service is withdrawing its notice of intent (NOI) to prepare an environmental impact statement (EIS) and the Weminuche Landscape Grazing Analysis draft EIS.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26574/san-juan-national-forest-colorado-weminuche-landscape-grazing-analysis-withdrawal",
+      "abstract": "The Hydrocarbons and Geothermal Energy Office (HGEO) of the Department of Energy (DOE) gives notice (Notice) of receipt of an application (Application), filed on December 9, 2026, by Rio Grande LNG, LLC (RGLNG). RGLNG requests blanket authorization to export liquefied natural gas (LNG) previously imported into the United States by vessel from foreign sources in a volume equivalent to 6 billion cubic feet of natural gas on a cumulative basis over a two-year period. RGLNG filed the Application under the Natural Gas Act (NGA).",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26648/rio-grande-lng-llc-application-for-blanket-authorization-to-export-previously-imported-liquefied",
       "agencies": [
         {
-          "name": "Agriculture Department",
-          "slug": "agriculture-department"
-        },
-        {
-          "name": "Forest Service",
-          "slug": "forest-service"
+          "name": "Energy Department",
+          "slug": "energy-department"
         }
       ]
     },
     {
-      "document_number": "2026-26572",
-      "publication_date": "2026-12-30",
-      "title": "Agency Information Collection Activity Under OMB Review: Per Diem to States for Care of Eligible Veterans in State Homes",
-      "type": "Notice",
-      "abstract": "In compliance with the Paperwork Reduction Act (PRA) of 1995, this notice announces that the Veterans Health Administration (VHA), Department of Veterans Affairs (VA), will submit the collection of information abstracted below to the Office of Management and Budget (OMB) for review and comment. The PRA submission describes the nature of the information collection and its expected cost and burden, and it includes the actual data collection instrument.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26572/agency-information-collection-activity-under-omb-review-per-diem-to-states-for-care-of-eligible",
-      "agencies": [
-        {
-          "name": "Veterans Affairs Department",
-          "slug": "veterans-affairs-department"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-26571",
-      "publication_date": "2026-12-30",
-      "title": "Airworthiness Directives; General Electric Company GE Aerospace Engines",
-      "type": "Proposed Rule",
-      "abstract": "The FAA proposes to adopt a new airworthiness directive (AD) for all General Electric Company GE Aerospace (GE) Model GE Passport 20-17BB1A, GE Passport 20-18BB1A, GE Passport 20-19BB1A, and GE Passport 20-19BB1B engines. This proposed AD was prompted by a report of inadequate creep properties of the high-pressure turbine (HPT) rotor interstage seal, which could lead to release of parts from the engine. This proposed AD would require revising the airworthiness limitations section (ALS) of the existing line (engine) maintenance manual (LMM) and the operator's existing approved maintenance program or inspection program, as applicable, to incorporate a reduced life limit for the HPT rotor interstage seal. The FAA is proposing this AD to address the unsafe condition on these products.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26571/airworthiness-directives-general-electric-company-ge-aerospace-engines",
-      "agencies": [
-        {
-          "name": "Transportation Department",
-          "slug": "transportation-department"
-        },
-        {
-          "name": "Federal Aviation Administration",
-          "slug": "federal-aviation-administration"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-26570",
-      "publication_date": "2026-12-30",
-      "title": "Agency Information Collection Activity Under OMB Review: VA Pilot Program on Graduate Medical Education and Residency (PPGMER)",
-      "type": "Notice",
-      "abstract": "In compliance with the Paperwork Reduction Act (PRA) of 1995, this notice announces that the Veterans Health Administration (VHA), Department of Veterans Affairs (VA), will submit the collection of information abstracted below to the Office of Management and Budget (OMB) for review and comment. The PRA submission describes the nature of the information collection and its expected cost and burden, and it includes the actual data collection instrument.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26570/agency-information-collection-activity-under-omb-review-va-pilot-program-on-graduate-medical",
-      "agencies": [
-        {
-          "name": "Veterans Affairs Department",
-          "slug": "veterans-affairs-department"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-26569",
-      "publication_date": "2026-12-30",
-      "title": "Notice of Proposed Subaward Under a Council-Selected Restoration Component Award",
-      "type": "Notice",
-      "abstract": "The Gulf Coast Ecosystem Restoration Council (Council) publishes notice of a proposed subaward from the Department of the Interior to the Student Conservation Association, a non-profit organization, for the purpose of supporting the park in implementing the recommended techniques developed and refined over the course of the project.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26569/notice-of-proposed-subaward-under-a-council-selected-restoration-component-award",
-      "agencies": [
-        {
-          "name": "Gulf Coast Ecosystem Restoration Council",
-          "slug": "gulf-coast-ecosystem-restoration-council"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-26568",
-      "publication_date": "2026-12-30",
-      "title": "Form 990 Fiscal Sponsorship Reporting",
-      "type": "Proposed Rule",
-      "abstract": "This document contains proposed regulations that would revise existing information reporting regulations to require public charities that serve as a fiscal sponsor to one or more charitable projects to report their fiscal sponsorship activities on annual information returns required to be filed with the IRS. These proposed regulations would affect public charities that serve as fiscal sponsors and the organizations and individuals that organize and carry out fiscally sponsored projects. This document also provides notice of a public hearing on the proposed regulations.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26568/form-990-fiscal-sponsorship-reporting",
-      "agencies": [
-        {
-          "name": "Treasury Department",
-          "slug": "treasury-department"
-        },
-        {
-          "name": "Internal Revenue Service",
-          "slug": "internal-revenue-service"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-26567",
-      "publication_date": "2026-12-30",
-      "title": "Port Arthur LNG North, LLC; Notice of Scoping Period Requesting Comments on Environmental Issues for the Planned Port Arthur LNG North Project, and Notice of Public Scoping Session",
+      "document_number": "2026-26647",
+      "publication_date": "2026-12-31",
+      "title": "Unified Series Trust and OneAscent Investment Solutions, LLC",
       "type": "Notice",
       "abstract": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26567/port-arthur-lng-north-llc-notice-of-scoping-period-requesting-comments-on-environmental-issues-for",
-      "agencies": [
-        {
-          "name": "Energy Department",
-          "slug": "energy-department"
-        },
-        {
-          "name": "Federal Energy Regulatory Commission",
-          "slug": "federal-energy-regulatory-commission"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-26566",
-      "publication_date": "2026-12-30",
-      "title": "Dundee Water Power and Land Company; Notice of Application for Surrender of Exemption Accepted for Filing, Soliciting Comments, Motions To Intervene, and Protests",
-      "type": "Notice",
-      "abstract": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26566/dundee-water-power-and-land-company-notice-of-application-for-surrender-of-exemption-accepted-for",
-      "agencies": [
-        {
-          "name": "Energy Department",
-          "slug": "energy-department"
-        },
-        {
-          "name": "Federal Energy Regulatory Commission",
-          "slug": "federal-energy-regulatory-commission"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-26565",
-      "publication_date": "2026-12-30",
-      "title": "Roaring Fork Interstate Gas Transmission, LLC; Roaring Fork Midstream, LLC: Notice of Petition for Declaratory Order",
-      "type": "Notice",
-      "abstract": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26565/roaring-fork-interstate-gas-transmission-llc-roaring-fork-midstream-llc-notice-of-petition-for",
-      "agencies": [
-        {
-          "name": "Energy Department",
-          "slug": "energy-department"
-        },
-        {
-          "name": "Federal Energy Regulatory Commission",
-          "slug": "federal-energy-regulatory-commission"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-26564",
-      "publication_date": "2026-12-30",
-      "title": "Equitrans, L.P.; Notice of Request Under Blanket Authorization and Establishing Intervention and Protest Deadline",
-      "type": "Notice",
-      "abstract": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26564/equitrans-lp-notice-of-request-under-blanket-authorization-and-establishing-intervention-and-protest",
-      "agencies": [
-        {
-          "name": "Energy Department",
-          "slug": "energy-department"
-        },
-        {
-          "name": "Federal Energy Regulatory Commission",
-          "slug": "federal-energy-regulatory-commission"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-26563",
-      "publication_date": "2026-12-30",
-      "title": "Vector Pipeline L.P.; Notice of Scoping Period Requesting Comments on Environmental Issues for the Proposed Vector 2028 Westbound Expansion Project, and Notice of Public Scoping Session",
-      "type": "Notice",
-      "abstract": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26563/vector-pipeline-lp-notice-of-scoping-period-requesting-comments-on-environmental-issues-for-the",
-      "agencies": [
-        {
-          "name": "Energy Department",
-          "slug": "energy-department"
-        },
-        {
-          "name": "Federal Energy Regulatory Commission",
-          "slug": "federal-energy-regulatory-commission"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-26562",
-      "publication_date": "2026-12-30",
-      "title": "Combined Notice of Filings",
-      "type": "Notice",
-      "abstract": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26562/combined-notice-of-filings",
-      "agencies": [
-        {
-          "name": "Energy Department",
-          "slug": "energy-department"
-        },
-        {
-          "name": "Federal Energy Regulatory Commission",
-          "slug": "federal-energy-regulatory-commission"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-26561",
-      "publication_date": "2026-12-30",
-      "title": "Combined Notice of Filings #1",
-      "type": "Notice",
-      "abstract": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26561/combined-notice-of-filings-1",
-      "agencies": [
-        {
-          "name": "Energy Department",
-          "slug": "energy-department"
-        },
-        {
-          "name": "Federal Energy Regulatory Commission",
-          "slug": "federal-energy-regulatory-commission"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-26560",
-      "publication_date": "2026-12-30",
-      "title": "Notice of Proposed Subaward Under a Council-Selected Restoration Component Award",
-      "type": "Notice",
-      "abstract": "The Gulf Coast Ecosystem Restoration Council (Council) publishes notice of a proposed subaward from the Department of the Interior to the Texas A&M Corpus Christi, a non-government organization, for the purpose of integrating landscape-scale habitat mapping, targeted physical restoration, and repeated monitoring to evaluate restoration effectiveness.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26560/notice-of-proposed-subaward-under-a-council-selected-restoration-component-award",
-      "agencies": [
-        {
-          "name": "Gulf Coast Ecosystem Restoration Council",
-          "slug": "gulf-coast-ecosystem-restoration-council"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-26559",
-      "publication_date": "2026-12-30",
-      "title": "Notice of Determinations; Culturally Significant Objects Being Imported for Storage, Conservation, Scientific Research, and/or Exhibition-Determinations: “Simeon Solomon: Queer and Jewish in Victorian London” Exhibition",
-      "type": "Notice",
-      "abstract": "Notice is hereby given of the following determinations: I hereby determine that certain objects being imported from abroad pursuant to agreements with their foreign owners or custodians for temporary storage, conservation, scientific research, and/or display in the exhibition \"Simeon Solomon: Queer and Jewish in Victorian London\" at the Delaware Art Museum, Wilmington, Delaware; the Los Angeles County Museum of Art, Los Angeles, California; and at possible additional exhibitions or venues yet to be determined, are of cultural significance, and, further, that their temporary storage, conservation, scientific research, and/or exhibition or display within the United States as aforementioned is in the national interest. I have ordered that Public Notice of these determinations be published in the Federal Register.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26559/notice-of-determinations-culturally-significant-objects-being-imported-for-storage-conservation",
-      "agencies": [
-        {
-          "name": "State Department",
-          "slug": "state-department"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-26558",
-      "publication_date": "2026-12-30",
-      "title": "Agency Information Collection Activities; Submission for OMB Review; Comment Request; Multiple Community Development Financial Institutions Fund Information Collection Requests",
-      "type": "Notice",
-      "abstract": "The Department of the Treasury will submit the following information collection requests to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995, on or after the date of publication of this notice. The public is invited to submit comments on these requests.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26558/agency-information-collection-activities-submission-for-omb-review-comment-request-multiple",
-      "agencies": [
-        {
-          "name": "Treasury Department",
-          "slug": "treasury-department"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-26557",
-      "publication_date": "2026-12-30",
-      "title": "Certain Vaporizer Devices, Cartridges Used Therewith, and Components Thereof II; Notice of Request for Submissions on the Public Interest",
-      "type": "Notice",
-      "abstract": "Notice is hereby given that on December 23, 2026, the presiding administrative law judge (\"ALJ\") issued an Initial Determination on Violation of Section 337. The ALJ also issued a Recommended Determination on remedy and bonding should a violation be found in the above-captioned investigation. The Commission is soliciting submissions on public interest issues raised by the recommended relief should the Commission find a violation. This notice is soliciting comments from the public and interested government agencies only.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26557/certain-vaporizer-devices-cartridges-used-therewith-and-components-thereof-ii-notice-of-request-for",
-      "agencies": [
-        {
-          "name": "International Trade Commission",
-          "slug": "international-trade-commission"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-26556",
-      "publication_date": "2026-12-30",
-      "title": "Source of Gross Income From Sales of Certain Inventory Property for Purposes of the Foreign Tax Credit Limitation",
-      "type": "Proposed Rule",
-      "abstract": "This document contains proposed regulations regarding the source of gross income from the sale or exchange of certain inventory property attributable to a foreign office or fixed place of business for purposes of the foreign tax credit limitation. The proposed regulations would affect taxpayers that claim the foreign tax credit and sell or exchange certain inventory property outside the United States using a foreign office or fixed place of business.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26556/source-of-gross-income-from-sales-of-certain-inventory-property-for-purposes-of-the-foreign-tax",
-      "agencies": [
-        {
-          "name": "Treasury Department",
-          "slug": "treasury-department"
-        },
-        {
-          "name": "Internal Revenue Service",
-          "slug": "internal-revenue-service"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-26555",
-      "publication_date": "2026-12-30",
-      "title": "Kemin Industries, Inc., Filing of Food Additive Petition (Animal Use)",
-      "type": "Proposed Rule",
-      "abstract": "The Food and Drug Administration (FDA or we) is announcing that we have filed a food additive petition, submitted by Kemin Industries, Inc., proposing that we amend our food additive regulations to provide for the safe use of Peroxypropionic acid solution as a chemical preservative in poultry feed and feed ingredients.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26555/kemin-industries-inc-filing-of-food-additive-petition-animal-use",
-      "agencies": [
-        {
-          "name": "Health and Human Services Department",
-          "slug": "health-and-human-services-department"
-        },
-        {
-          "name": "Food and Drug Administration",
-          "slug": "food-and-drug-administration"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-26554",
-      "publication_date": "2026-12-30",
-      "title": "Deregistration Under Section 8(f) of the Investment Company Act of 1940",
-      "type": "Notice",
-      "abstract": "Applicant, a closed-end investment company, seeks an order declaring that it has ceased to be an investment company. The applicant has transferred its assets to BlackRock Muni Holdings California Quality Fund, Inc., and on February 9, 2026, made a final distribution to its shareholders based on net asset value. Expenses of $172,373 incurred in connection with the reorganization were paid by the applicant, the applicant's investment adviser, and the acquiring fund. Filing Date: The application was filed on November 19, 2026. Applicant's Address: 100 Bellevue Parkway, Wilmington, Delaware 19809.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26554/deregistration-under-section-8f-of-the-investment-company-act-of-1940",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26647/unified-series-trust-and-oneascent-investment-solutions-llc",
       "agencies": [
         {
           "name": "Securities and Exchange Commission",
@@ -458,66 +212,86 @@
       ]
     },
     {
-      "document_number": "2026-26553",
-      "publication_date": "2026-12-30",
-      "title": "Parts and Accessories Necessary for Safe Operation; Application for Exemption From Aumovio SE",
+      "document_number": "2026-26646",
+      "publication_date": "2026-12-31",
+      "title": "Endangered Species; File No. 50155",
       "type": "Notice",
-      "abstract": "FMCSA announces its final decision to grant a limited 5-year exemption to Aumovio SE [Societas Europaea] (Aumovio), formerly Continental AG's Automotive division, to allow motor carriers to operate commercial motor vehicles (CMVs) equipped with Aumovio's ProViu Mirror camera monitor system (CMS) installed as an alternative to the two rear-vision mirrors required by the Federal Motor Carrier Safety Regulations (FMCSRs). FMCSA has determined that the exemption, subject to the terms and conditions set forth below, would likely to achieve a level of safety equivalent to or greater than the level that would be achieved in the absence of the exemption.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26553/parts-and-accessories-necessary-for-safe-operation-application-for-exemption-from-aumovio-se",
+      "abstract": "Notice is hereby given that NMFS Greater Atlantic Region Fisheries Office (GARFO), 55 Great Republic Drive, Gloucester MA 01930 [Responsible Party: Julie Crocker], has applied in due form for a permit to take Atlantic (Acipenser oxyrinchus) and shortnose (A. brevirostrum) sturgeon parts for purposes of scientific research.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26646/endangered-species-file-no-50155",
       "agencies": [
         {
-          "name": "Transportation Department",
-          "slug": "transportation-department"
+          "name": "Commerce Department",
+          "slug": "commerce-department"
         },
         {
-          "name": "Federal Motor Carrier Safety Administration",
-          "slug": "federal-motor-carrier-safety-administration"
+          "name": "National Oceanic and Atmospheric Administration",
+          "slug": "national-oceanic-and-atmospheric-administration"
         }
       ]
     },
     {
-      "document_number": "2026-26552",
-      "publication_date": "2026-12-30",
-      "title": "Commercial Driver's License: Exemption for Experienced Current and Former Military Service Members",
+      "document_number": "2026-26645",
+      "publication_date": "2026-12-31",
+      "title": "Segall Bryant & Hamill Trust and Segall Bryant & Hamill, LLC",
       "type": "Notice",
-      "abstract": "FMCSA requests public comment on its proposal to provide a 5- year exemption to extend from one year to two years the eligible period for experienced current and former military service members to obtain a commercial learner's permit (CLP) or commercial driver's license (CDL) through the Military Skills Test Waiver and Even Exchange programs and to apply for a CLP or a CDL in the State where the service member is stationed but not domiciled.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26552/commercial-drivers-license-exemption-for-experienced-current-and-former-military-service-members",
+      "abstract": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26645/segall-bryant-and-hamill-trust-and-segall-bryant-and-hamill-llc",
       "agencies": [
         {
-          "name": "Transportation Department",
-          "slug": "transportation-department"
-        },
-        {
-          "name": "Federal Motor Carrier Safety Administration",
-          "slug": "federal-motor-carrier-safety-administration"
+          "name": "Securities and Exchange Commission",
+          "slug": "securities-and-exchange-commission"
         }
       ]
     },
     {
-      "document_number": "2026-26551",
-      "publication_date": "2026-12-30",
-      "title": "Commercial Driver's License: Application for Exemption; Virginia Department of Motor Vehicles",
+      "document_number": "2026-26644",
+      "publication_date": "2026-12-31",
+      "title": "Formations of, Acquisitions by, and Mergers of Bank Holding Companies",
       "type": "Notice",
-      "abstract": "FMCSA announces its decision to deny the application for exemption from the Virginia Department of Motor Vehicles (VA DMV) from the commercial driver's license (CDL) requirements to permit the Commonwealth of Virginia to temporarily extend the validity of CDLs and commercial learner's permits (CLPs) during declared emergencies. FMCSA analyzed the application and public comments and determined that the exemption would not likely achieve a level of safety that is equivalent to, or greater than, the level that would be achieved absent such exemption.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26551/commercial-drivers-license-application-for-exemption-virginia-department-of-motor-vehicles",
+      "abstract": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26644/formations-of-acquisitions-by-and-mergers-of-bank-holding-companies",
       "agencies": [
         {
-          "name": "Transportation Department",
-          "slug": "transportation-department"
-        },
-        {
-          "name": "Federal Motor Carrier Safety Administration",
-          "slug": "federal-motor-carrier-safety-administration"
+          "name": "Federal Reserve System",
+          "slug": "federal-reserve-system"
         }
       ]
     },
     {
-      "document_number": "2026-26550",
-      "publication_date": "2026-12-30",
-      "title": "Security Zone; Lower Mississippi River, Mile Marker 94 to 96 Above Head of Passes, New Orleans, LA-New Years Eve Events",
+      "document_number": "2026-26643",
+      "publication_date": "2026-12-31",
+      "title": "Change in Bank Control Notices; Acquisitions of Shares of a Bank or Bank Holding Company",
+      "type": "Notice",
+      "abstract": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26643/change-in-bank-control-notices-acquisitions-of-shares-of-a-bank-or-bank-holding-company",
+      "agencies": [
+        {
+          "name": "Federal Reserve System",
+          "slug": "federal-reserve-system"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26642",
+      "publication_date": "2026-12-31",
+      "title": "New Postal Products",
+      "type": "Notice",
+      "abstract": "The Commission is noticing a recent Postal Service filing for the Commission's consideration concerning a negotiated service agreement. This notice informs the public of the filing, invites public comment, and takes other administrative steps.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26642/new-postal-products",
+      "agencies": [
+        {
+          "name": "Postal Regulatory Commission",
+          "slug": "postal-regulatory-commission"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26641",
+      "publication_date": "2026-12-31",
+      "title": "Safety Zone; Providence Fireworks, Providence, RI",
       "type": "Rule",
-      "abstract": "The Coast Guard will enforce a security zone for all navigable waters within 350 yards off the Left Descending Bank (LDB) of the Lower Mississippi River (LMR) from Mile Marker (MM) 94 to Mile Marker (MM) 96, Above Head of Passes (AHP), New Orleans, LA. Our regulation is necessary to provide security and protection for events taking place on or adjacent to the Mississippi River during New Years Eve 2026. No person or vessel may enter this security zone unless authorized by the Captain of the Port New Orleans or a designated representative.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26550/security-zone-lower-mississippi-river-mile-marker-94-to-96-above-head-of-passes-new-orleans-la-new",
+      "abstract": "The Coast Guard will enforce the safety zone for the Providence Fireworks on December 31, 2026, to provide for the safety of life on navigable waterways during this fireworks display. Our regulation for annually recurring marine events held in the Coast Guard's Southeastern New England Captain of the Port Zone identifies the regulated area for this event in Providence, RI. During the enforcement period, the operator of any vessel in the regulated area must comply with directions from the Patrol Commander or any Official Patrol displaying a Coast Guard ensign.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26641/safety-zone-providence-fireworks-providence-ri",
       "agencies": [
         {
           "name": "Homeland Security Department",
@@ -530,76 +304,30 @@
       ]
     },
     {
-      "document_number": "2026-26549",
-      "publication_date": "2026-12-30",
-      "title": "Uniform Compliance Date for Food Labeling Regulations",
+      "document_number": "2026-26640",
+      "publication_date": "2026-12-31",
+      "title": "Safety Zone; Acushnet River, New Bedford, MA",
       "type": "Rule",
-      "abstract": "FSIS is establishing January 1, 2030, as the uniform compliance date for new meat and poultry product labeling regulations that will be issued between January 1, 2027, and December 31, 2028. FSIS periodically announces uniform compliance dates for new meat and poultry product labeling regulations to minimize the economic impact of label changes.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26549/uniform-compliance-date-for-food-labeling-regulations",
+      "abstract": "The Coast Guard is establishing a temporary safety zone for navigable waters within a 120-yard radius of a fireworks barge, the launch site for fireworks in the vicinity of New Bedford, MA. The safety zone is needed to protect personnel, vessels, and the marine environment from potential hazards associated with an overwater fireworks display. Entry of vessels or persons into this zone is prohibited unless specifically authorized by the Captain of the Port, Sector Southeastern New England, or their designated representative.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26640/safety-zone-acushnet-river-new-bedford-ma",
       "agencies": [
         {
-          "name": "Agriculture Department",
-          "slug": "agriculture-department"
+          "name": "Homeland Security Department",
+          "slug": "homeland-security-department"
         },
         {
-          "name": "Food Safety and Inspection Service",
-          "slug": "food-safety-and-inspection-service"
+          "name": "Coast Guard",
+          "slug": "coast-guard"
         }
       ]
     },
     {
-      "document_number": "2026-26548",
-      "publication_date": "2026-12-30",
-      "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-Level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework; Limited Transitional Safe Harbor for Certain Existing State-Approved Issuers",
-      "type": "Rule",
-      "abstract": "The Department of the Treasury (Treasury) is issuing a final rule to implement section 4(c) of the Guiding and Establishing National Innovation for U.S. Stablecoins (GENIUS) Act by establishing broad- based principles for determining when a State-level regulatory regime is substantially similar to the Federal regulatory framework. In addition, this final rule includes a related transitional safe harbor under section 3 of the GENIUS Act to ensure that certain existing State-licensed issuers can continue operations without disruption for up to 12 months while the State substantial similarity certification process is underway.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26548/genius-act-broad-based-principles-for-determining-whether-a-state-level-regulatory-regime-is",
-      "agencies": [
-        {
-          "name": "Treasury Department",
-          "slug": "treasury-department"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-26547",
-      "publication_date": "2026-12-30",
-      "title": "Qualification of Drivers; Exemption Applications; Hearing",
+      "document_number": "2026-26639",
+      "publication_date": "2026-12-31",
+      "title": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension Without Change of a Previously Approved Collection; Title-Application for Permit To Export Controlled Substances, Application for Permit To Export Controlled Substances for Subsequent Reexport; DEA Form 161, 161R, 161R-EEA",
       "type": "Notice",
-      "abstract": "FMCSA announces its decision to renew exemptions for 17 individuals from the hearing requirement in the Federal Motor Carrier Safety Regulations (FMCSRs) for interstate commercial motor vehicle (CMV) drivers. The exemptions enable these hard of hearing and deaf individuals to continue to operate CMVs in interstate commerce.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26547/qualification-of-drivers-exemption-applications-hearing",
-      "agencies": [
-        {
-          "name": "Transportation Department",
-          "slug": "transportation-department"
-        },
-        {
-          "name": "Federal Motor Carrier Safety Administration",
-          "slug": "federal-motor-carrier-safety-administration"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-26546",
-      "publication_date": "2026-12-30",
-      "title": "Submission for OMB Review; Comment Request",
-      "type": "Notice",
-      "abstract": null,
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26546/submission-for-omb-review-comment-request",
-      "agencies": [
-        {
-          "name": "Agriculture Department",
-          "slug": "agriculture-department"
-        }
-      ]
-    },
-    {
-      "document_number": "2026-26545",
-      "publication_date": "2026-12-30",
-      "title": "Certification of Texas Capital Counsel Mechanism",
-      "type": "Notice",
-      "abstract": "Federal law makes certain procedural benefits available to States in federal habeas corpus review of capital cases, where the Attorney General certifies that the State has established a postconviction capital counsel mechanism satisfying the requirements of chapter 154 of title 28. Exercising authority delegated by the Attorney General, the Assistant Attorney General for the Office of Legal Policy certifies in this notice that Texas has such a mechanism, which was established on August 2, 1999.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26545/certification-of-texas-capital-counsel-mechanism",
+      "abstract": "The Department of Justice (DOJ), Drug Enforcement Administration (DEA), will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26639/agency-information-collection-activities-proposed-ecollection-ecomments-requested-extension-without",
       "agencies": [
         {
           "name": "Justice Department",
@@ -608,228 +336,444 @@
       ]
     },
     {
-      "document_number": "2026-26544",
-      "publication_date": "2026-12-30",
-      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application To Preserve Residence for Naturalization",
+      "document_number": "2026-26638",
+      "publication_date": "2026-12-31",
+      "title": "Agency Information Collection Activities; Proposed eCollection, eComments Requested; Extension Without Change of a Previously Approved Collection Title-Report of Theft or Loss of Controlled Substance-DEA Form 106 and Report of Loss or Disappearance of Listed Chemicals-DEA Form 107",
       "type": "Notice",
-      "abstract": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26544/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "abstract": "The Drug Enforcement Administration (DEA), Department of Justice (DOJ), will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26638/agency-information-collection-activities-proposed-ecollection-ecomments-requested-extension-without",
       "agencies": [
         {
-          "name": "Homeland Security Department",
-          "slug": "homeland-security-department"
-        },
-        {
-          "name": "U.S. Citizenship and Immigration Services",
-          "slug": "u-s-citizenship-and-immigration-services"
+          "name": "Justice Department",
+          "slug": "justice-department"
         }
       ]
     },
     {
-      "document_number": "2026-26543",
-      "publication_date": "2026-12-30",
-      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Naturalization",
+      "document_number": "2026-26637",
+      "publication_date": "2026-12-31",
+      "title": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension of a Previously Approved Collection; Title-Regulated Transactions in Tableting/Encapsulating Machines",
       "type": "Notice",
-      "abstract": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26543/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "abstract": "The Drug Enforcement Administration (DEA), Department of Justice (DOJ), will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26637/agency-information-collection-activities-proposed-ecollection-ecomments-requested-extension-of-a",
       "agencies": [
         {
-          "name": "Homeland Security Department",
-          "slug": "homeland-security-department"
-        },
-        {
-          "name": "U.S. Citizenship and Immigration Services",
-          "slug": "u-s-citizenship-and-immigration-services"
+          "name": "Justice Department",
+          "slug": "justice-department"
         }
       ]
     },
     {
-      "document_number": "2026-26542",
-      "publication_date": "2026-12-30",
-      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Request for Hearing on a Decision in Naturalization Proceedings Under Section 336",
+      "document_number": "2026-26636",
+      "publication_date": "2026-12-31",
+      "title": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension Without Change of a Previously Approved Collection: Import/Export Declaration for List I and List II Chemicals DEA Forms 486, 486A",
       "type": "Notice",
-      "abstract": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26542/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "abstract": "The Department of Justice (DOJ), Drug Enforcement Administration (DEA), will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26636/agency-information-collection-activities-proposed-ecollection-ecomments-requested-extension-without",
       "agencies": [
         {
-          "name": "Homeland Security Department",
-          "slug": "homeland-security-department"
-        },
-        {
-          "name": "U.S. Citizenship and Immigration Services",
-          "slug": "u-s-citizenship-and-immigration-services"
+          "name": "Justice Department",
+          "slug": "justice-department"
         }
       ]
     },
     {
-      "document_number": "2026-26541",
-      "publication_date": "2026-12-30",
-      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Petition for Qualifying Family Member of a U-1 Nonimmigrant",
+      "document_number": "2026-26635",
+      "publication_date": "2026-12-31",
+      "title": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension Without Change of a Previously Approved Collection: Application for Permit To Import Controlled Substances for Domestic and/or Scientific Purposes Pursuant to 21 U.S.C 952 DEA Form 357",
       "type": "Notice",
-      "abstract": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26541/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "abstract": "The Department of Justice (DOJ), Drug Enforcement Administration (DEA), will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26635/agency-information-collection-activities-proposed-ecollection-ecomments-requested-extension-without",
       "agencies": [
         {
-          "name": "Homeland Security Department",
-          "slug": "homeland-security-department"
-        },
-        {
-          "name": "U.S. Citizenship and Immigration Services",
-          "slug": "u-s-citizenship-and-immigration-services"
+          "name": "Justice Department",
+          "slug": "justice-department"
         }
       ]
     },
     {
-      "document_number": "2026-26540",
-      "publication_date": "2026-12-30",
-      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Suspension of Deportation or Special Rule Cancellation of Removal (NACARA)",
+      "document_number": "2026-26634",
+      "publication_date": "2026-12-31",
+      "title": "Agency Information Collection Activities; Proposed eCollection eComments Requested; Extension Without Change of a Previously Approved Collection: Controlled Substances Import/Export Declaration DEA Form 236",
       "type": "Notice",
-      "abstract": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26540/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "abstract": "The Department of Justice (DOJ), Drug Enforcement Administration (DEA), will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26634/agency-information-collection-activities-proposed-ecollection-ecomments-requested-extension-without",
       "agencies": [
         {
-          "name": "Homeland Security Department",
-          "slug": "homeland-security-department"
-        },
-        {
-          "name": "U.S. Citizenship and Immigration Services",
-          "slug": "u-s-citizenship-and-immigration-services"
+          "name": "Justice Department",
+          "slug": "justice-department"
         }
       ]
     },
     {
-      "document_number": "2026-26539",
-      "publication_date": "2026-12-30",
-      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Action on an Approved Application or Petition",
+      "document_number": "2026-26633",
+      "publication_date": "2026-12-31",
+      "title": "Agency Information Collection Activities; Proposed eCollection, eComments Requested; Extension of a Previously Approved Collection: Registrant Record of Controlled Substances Destroyed-DEA Form 41",
       "type": "Notice",
-      "abstract": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26539/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "abstract": "The Drug Enforcement Administration (DEA), Department of Justice (DOJ), will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and approval in accordance with the Paperwork Reduction Act of 1995.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26633/agency-information-collection-activities-proposed-ecollection-ecomments-requested-extension-of-a",
       "agencies": [
         {
-          "name": "Homeland Security Department",
-          "slug": "homeland-security-department"
-        },
-        {
-          "name": "U.S. Citizenship and Immigration Services",
-          "slug": "u-s-citizenship-and-immigration-services"
+          "name": "Justice Department",
+          "slug": "justice-department"
         }
       ]
     },
     {
-      "document_number": "2026-26538",
-      "publication_date": "2026-12-30",
-      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Consideration of Deferred Action for Childhood Arrivals",
+      "document_number": "2026-26632",
+      "publication_date": "2026-12-31",
+      "title": "Agency Information Collection Activities; Extension of Collection; Comment Request; Safety Standard for Multi-Purpose Lighters",
       "type": "Notice",
-      "abstract": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26538/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "abstract": "As required by the Paperwork Reduction Act of 1995 (PRA), the Consumer Product Safety Commission (CPSC or Commission) requests comments on a proposed extension of approval of a collection of information associated with the Safety Standard for Multi-Purpose Lighters. The Office of Management and Budget (OMB) previously approved the collection of information under control number 3041-0130. OMB's most recent extension of approval will expire on March 31, 2027. The Commission will consider all comments received in response to this notice before requesting an extension of this collection of information from OMB.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26632/agency-information-collection-activities-extension-of-collection-comment-request-safety-standard-for",
       "agencies": [
         {
-          "name": "Homeland Security Department",
-          "slug": "homeland-security-department"
-        },
-        {
-          "name": "U.S. Citizenship and Immigration Services",
-          "slug": "u-s-citizenship-and-immigration-services"
+          "name": "Consumer Product Safety Commission",
+          "slug": "consumer-product-safety-commission"
         }
       ]
     },
     {
-      "document_number": "2026-26537",
-      "publication_date": "2026-12-30",
-      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Temporary Protected Status",
+      "document_number": "2026-26631",
+      "publication_date": "2026-12-31",
+      "title": "Agency Information Collection Activities; Extension of Collection; Comment Request; Procedures for the Export of Noncomplying Products",
       "type": "Notice",
-      "abstract": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26537/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "abstract": "As required by the Paperwork Reduction Act of 1995 (PRA), the Consumer Product Safety Commission (CPSC or Commission) requests comments on a proposed extension of approval of a collection of information relating to the procedures for the export of noncomplying products. The Office of Management and Budget (OMB) previously approved the collection of information under control number 3041-0003. OMB's most recent extension of approval will expire on March 31, 2027. The Commission will consider all comments received in response to this notice before requesting an extension of this collection of information from OMB.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26631/agency-information-collection-activities-extension-of-collection-comment-request-procedures-for-the",
       "agencies": [
         {
-          "name": "Homeland Security Department",
-          "slug": "homeland-security-department"
-        },
-        {
-          "name": "U.S. Citizenship and Immigration Services",
-          "slug": "u-s-citizenship-and-immigration-services"
+          "name": "Consumer Product Safety Commission",
+          "slug": "consumer-product-safety-commission"
         }
       ]
     },
     {
-      "document_number": "2026-26536",
-      "publication_date": "2026-12-30",
-      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Family Unity Benefits",
+      "document_number": "2026-26630",
+      "publication_date": "2026-12-31",
+      "title": "Agency Information Collection Activities; Extension of Collection; Comment Request; Standard for All-Terrain Vehicles",
       "type": "Notice",
-      "abstract": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26536/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "abstract": "As required by the Paperwork Reduction Act of 1995 (PRA), the Consumer Product Safety Commission (CPSC or Commission) requests comments on a proposed extension of approval of a collection of information associated with the Standard for All- Terrain Vehicles. The Office of Management and Budget (OMB) previously approved the collection of information under control number 3041-0196. OMB's most recent extension of approval will expire on March 31, 2027. The Commission will consider all comments received in response to this notice before requesting an extension of this collection of information from OMB.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26630/agency-information-collection-activities-extension-of-collection-comment-request-standard-for",
       "agencies": [
         {
-          "name": "Homeland Security Department",
-          "slug": "homeland-security-department"
-        },
-        {
-          "name": "U.S. Citizenship and Immigration Services",
-          "slug": "u-s-citizenship-and-immigration-services"
+          "name": "Consumer Product Safety Commission",
+          "slug": "consumer-product-safety-commission"
         }
       ]
     },
     {
-      "document_number": "2026-26535",
-      "publication_date": "2026-12-30",
-      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Employment Authorization for Abused Nonimmigrant Spouse",
+      "document_number": "2026-26629",
+      "publication_date": "2026-12-31",
+      "title": "Lease for Sale Falkirk Mining Company, Falkirk Mine Lease-by-Application NDMT 106782389, McLean County, ND",
       "type": "Notice",
-      "abstract": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26535/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "abstract": "Notice is hereby given that Federal coal resources in lands in McLean County, North Dakota, will be offered for competitive lease by sealed bid in accordance with the provisions of the Mineral Leasing Act of 1920, as amended.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26629/lease-for-sale-falkirk-mining-company-falkirk-mine-lease-by-application-ndmt-106782389-mclean-county",
       "agencies": [
         {
-          "name": "Homeland Security Department",
-          "slug": "homeland-security-department"
+          "name": "Interior Department",
+          "slug": "interior-department"
         },
         {
-          "name": "U.S. Citizenship and Immigration Services",
-          "slug": "u-s-citizenship-and-immigration-services"
+          "name": "Land Management Bureau",
+          "slug": "land-management-bureau"
         }
       ]
     },
     {
-      "document_number": "2026-26534",
-      "publication_date": "2026-12-30",
-      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application To Adjust Status From Temporary to Permanent Resident",
+      "document_number": "2026-26628",
+      "publication_date": "2026-12-31",
+      "title": "Agency Information Collection Activities; Extension of Collection; Comment Request; Safety Standard for Bicycle Helmets",
       "type": "Notice",
-      "abstract": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26534/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "abstract": "As required by the Paperwork Reduction Act of 1995 (PRA), the Consumer Product Safety Commission (CPSC or Commission) requests comments on a proposed extension of approval of a collection of information associated with the Safety Standard for Bicycle Helmets. The Office of Management and Budget (OMB) previously approved the collection of information under control number 3041-0127. OMB's most recent extension of approval will expire on March 31, 2027. The Commission will consider all comments received in response to this notice before requesting an extension of this collection of information from OMB.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26628/agency-information-collection-activities-extension-of-collection-comment-request-safety-standard-for",
       "agencies": [
         {
-          "name": "Homeland Security Department",
-          "slug": "homeland-security-department"
-        },
-        {
-          "name": "U.S. Citizenship and Immigration Services",
-          "slug": "u-s-citizenship-and-immigration-services"
+          "name": "Consumer Product Safety Commission",
+          "slug": "consumer-product-safety-commission"
         }
       ]
     },
     {
-      "document_number": "2026-26533",
-      "publication_date": "2026-12-30",
-      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Waiver of Grounds of Inadmissibility Under Sections 245A or 210 of the Immigration and Nationality Act",
+      "document_number": "2026-26627",
+      "publication_date": "2026-12-31",
+      "title": "Alabama Power Company; Notice of Application Accepted for Filing and Soliciting Comments, Motions To Intervene, And Protests",
       "type": "Notice",
-      "abstract": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26533/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "abstract": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26627/alabama-power-company-notice-of-application-accepted-for-filing-and-soliciting-comments-motions-to",
       "agencies": [
         {
-          "name": "Homeland Security Department",
-          "slug": "homeland-security-department"
+          "name": "Energy Department",
+          "slug": "energy-department"
         },
         {
-          "name": "U.S. Citizenship and Immigration Services",
-          "slug": "u-s-citizenship-and-immigration-services"
+          "name": "Federal Energy Regulatory Commission",
+          "slug": "federal-energy-regulatory-commission"
         }
       ]
     },
     {
-      "document_number": "2026-26532",
-      "publication_date": "2026-12-30",
-      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Waiver of the Foreign Residence Requirement of Section 212(e) of the Immigration and Nationality Act",
+      "document_number": "2026-26626",
+      "publication_date": "2026-12-31",
+      "title": "National Fuel Gas Supply Corporation; Notice of Request Under Blanket Authorization and Establishing Intervention and Protest Deadline",
+      "type": "Notice",
+      "abstract": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26626/national-fuel-gas-supply-corporation-notice-of-request-under-blanket-authorization-and-establishing",
+      "agencies": [
+        {
+          "name": "Energy Department",
+          "slug": "energy-department"
+        },
+        {
+          "name": "Federal Energy Regulatory Commission",
+          "slug": "federal-energy-regulatory-commission"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26625",
+      "publication_date": "2026-12-31",
+      "title": "Combined Notice of Filings",
+      "type": "Notice",
+      "abstract": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26625/combined-notice-of-filings",
+      "agencies": [
+        {
+          "name": "Energy Department",
+          "slug": "energy-department"
+        },
+        {
+          "name": "Federal Energy Regulatory Commission",
+          "slug": "federal-energy-regulatory-commission"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26624",
+      "publication_date": "2026-12-31",
+      "title": "Combined Notice of Filings #2",
+      "type": "Notice",
+      "abstract": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26624/combined-notice-of-filings-2",
+      "agencies": [
+        {
+          "name": "Energy Department",
+          "slug": "energy-department"
+        },
+        {
+          "name": "Federal Energy Regulatory Commission",
+          "slug": "federal-energy-regulatory-commission"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26623",
+      "publication_date": "2026-12-31",
+      "title": "Combined Notice of Filings #1",
+      "type": "Notice",
+      "abstract": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26623/combined-notice-of-filings-1",
+      "agencies": [
+        {
+          "name": "Energy Department",
+          "slug": "energy-department"
+        },
+        {
+          "name": "Federal Energy Regulatory Commission",
+          "slug": "federal-energy-regulatory-commission"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26622",
+      "publication_date": "2026-12-31",
+      "title": "Animal Drug User Fees and Fee Waivers and Reductions; Draft Guidance for Industry; Availability",
+      "type": "Notice",
+      "abstract": "The Food and Drug Administration (FDA or Agency) is announcing the availability of a draft guidance for industry (GFI) #170 titled \"Animal Drug User Fees and Fee Waivers and Reductions.\" When finalized, this draft document will revise the existing GFI #170 (dated April 2023) by updating guidance on the types of fees the FDA is authorized to collect under the Animal Drug User Fee Act of 2003 (ADUFA), as amended by the Animal Drug User Fee Amendments of 2023, and how to request waivers and reductions from these fees. The draft revised GFI describes the types of fees and fee waivers and reductions, the information FDA recommends those requesting a waiver or reduction submit in support of their request, how to submit the request, and FDA's process for reviewing the requests.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26622/animal-drug-user-fees-and-fee-waivers-and-reductions-draft-guidance-for-industry-availability",
+      "agencies": [
+        {
+          "name": "Health and Human Services Department",
+          "slug": "health-and-human-services-department"
+        },
+        {
+          "name": "Food and Drug Administration",
+          "slug": "food-and-drug-administration"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26621",
+      "publication_date": "2026-12-31",
+      "title": "Environmental Impact Statements; Notice of Availability",
+      "type": "Notice",
+      "abstract": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26621/environmental-impact-statements-notice-of-availability",
+      "agencies": [
+        {
+          "name": "Environmental Protection Agency",
+          "slug": "environmental-protection-agency"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26620",
+      "publication_date": "2026-12-31",
+      "title": "Patient-Level Data for Drugs and Biological Products Submissions Containing Real-World Data and Real-World Evidence; Request for Information; Extension of Comment Period",
+      "type": "Notice",
+      "abstract": "The Food and Drug Administration (FDA or the Agency) is extending the comment period for the request for information (RFI) that appeared in the Federal Register of November 12, 2026. In the notice, FDA requested comments on patient-level data for drugs and biological products submissions containing real-world data and real-world evidence. The Agency is taking this action in response to requests for an extension to allow interested persons additional time to submit comments.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26620/patient-level-data-for-drugs-and-biological-products-submissions-containing-real-world-data-and",
+      "agencies": [
+        {
+          "name": "Health and Human Services Department",
+          "slug": "health-and-human-services-department"
+        },
+        {
+          "name": "Food and Drug Administration",
+          "slug": "food-and-drug-administration"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26619",
+      "publication_date": "2026-12-31",
+      "title": "Agency Forms Submitted for OMB Review, Request for Comments",
+      "type": "Notice",
+      "abstract": null,
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26619/agency-forms-submitted-for-omb-review-request-for-comments",
+      "agencies": [
+        {
+          "name": "Railroad Retirement Board",
+          "slug": "railroad-retirement-board"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26618",
+      "publication_date": "2026-12-31",
+      "title": "30-Day Notice of Proposed Information Collection: Disaster Recovery Grant Reporting System (DRGR)",
+      "type": "Notice",
+      "abstract": "HUD is seeking approval from the Office of Management and Budget (OMB) for the information collection described below. In accordance with the Paperwork Reduction Act, HUD is requesting comments from all interested parties on the proposed collection of information. The purpose of this notice is to allow for 30 days of public comment.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26618/30-day-notice-of-proposed-information-collection-disaster-recovery-grant-reporting-system-drgr",
+      "agencies": [
+        {
+          "name": "Housing and Urban Development Department",
+          "slug": "housing-and-urban-development-department"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26617",
+      "publication_date": "2026-12-31",
+      "title": "Presidential Declaration Amendment of a Major Disaster for Public Assistance Only for the State of Florida",
+      "type": "Notice",
+      "abstract": "This is an amendment of the Presidential declaration of a major disaster for Public Assistance Only for the State of Florida (FEMA-4955-DR), dated October 27,/2026. Incident: Hurricane Isaias.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26617/presidential-declaration-amendment-of-a-major-disaster-for-public-assistance-only-for-the-state-of",
+      "agencies": [
+        {
+          "name": "Small Business Administration",
+          "slug": "small-business-administration"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26616",
+      "publication_date": "2026-12-31",
+      "title": "Presidential Declaration Amendment of a Major Disaster for the State of Florida",
+      "type": "Notice",
+      "abstract": "This is an amendment of the Presidential declaration of a major disaster for the State of Florida (FEMA-4955-DR), dated October 27, 2026. Incident: Hurricane Isaias.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26616/presidential-declaration-amendment-of-a-major-disaster-for-the-state-of-florida",
+      "agencies": [
+        {
+          "name": "Small Business Administration",
+          "slug": "small-business-administration"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26615",
+      "publication_date": "2026-12-31",
+      "title": "Limitation on Deduction for Business Interest Expense",
+      "type": "Rule",
+      "abstract": "This document contains final and temporary regulations regarding the limitation on the deduction for business interest expense. The temporary regulations provide guidance regarding add-back and subtraction adjustments with regard to depreciation, amortization, and depletion that are made to determine adjusted taxable income for purposes of computing the limitation on the deduction for business interest expense. The temporary regulations affect taxpayers that are subject to the limitation on the deduction for business interest expense.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26615/limitation-on-deduction-for-business-interest-expense",
+      "agencies": [
+        {
+          "name": "Treasury Department",
+          "slug": "treasury-department"
+        },
+        {
+          "name": "Internal Revenue Service",
+          "slug": "internal-revenue-service"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26614",
+      "publication_date": "2026-12-31",
+      "title": "Limitation on Deduction for Business Interest Expense",
+      "type": "Proposed Rule",
+      "abstract": "This notice of proposed rulemaking provides proposed rules addressing the limitation on the deduction for business interest expense to reflect recent legislative changes. This document also withdraws a portion of a notice of proposed rulemaking published in the Proposed Rules section of the Federal Register on September 14, 2020. The proposed regulations would affect taxpayers with business interest expense.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26614/limitation-on-deduction-for-business-interest-expense",
+      "agencies": [
+        {
+          "name": "Treasury Department",
+          "slug": "treasury-department"
+        },
+        {
+          "name": "Internal Revenue Service",
+          "slug": "internal-revenue-service"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26613",
+      "publication_date": "2026-12-31",
+      "title": "Administrative Declaration of a Disaster for the State of California",
+      "type": "Notice",
+      "abstract": "This is notice of an Administrative declaration of a disaster for the state of California dated December 28, 2026. Incident: 2026 Late October King Tides and Storm.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26613/administrative-declaration-of-a-disaster-for-the-state-of-california",
+      "agencies": [
+        {
+          "name": "Small Business Administration",
+          "slug": "small-business-administration"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26612",
+      "publication_date": "2026-12-31",
+      "title": "Administrative Declaration of a Disaster for the State of California",
+      "type": "Notice",
+      "abstract": "This is notice of an Administrative declaration of a disaster for the state of California dated December 28, 2026. Incident: 2026 Late November King Tides.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26612/administrative-declaration-of-a-disaster-for-the-state-of-california",
+      "agencies": [
+        {
+          "name": "Small Business Administration",
+          "slug": "small-business-administration"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26611",
+      "publication_date": "2026-12-31",
+      "title": "Administrative Declaration of a Disaster for the State of California",
+      "type": "Notice",
+      "abstract": "This is notice of an Administrative declaration of a disaster for the state of California dated December 28, 2026. Incident: 2026 Late November to Early December Storms.",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26611/administrative-declaration-of-a-disaster-for-the-state-of-california",
+      "agencies": [
+        {
+          "name": "Small Business Administration",
+          "slug": "small-business-administration"
+        }
+      ]
+    },
+    {
+      "document_number": "2026-26610",
+      "publication_date": "2026-12-31",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Petition for Alien Fiancé(e)",
       "type": "Notice",
       "abstract": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
-      "html_url": "https://www.federalregister.gov/documents/2026/12/30/2026-26532/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "html_url": "https://www.federalregister.gov/documents/2026/12/31/2026-26610/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "agencies": [
         {
           "name": "Homeland Security Department",
